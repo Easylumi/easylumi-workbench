@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "update_time": "2026-12-01 09:05:52",
+  "update_time": "2026-12-01 21:27:36",
   "track": "女性成长、励志、口播（涵盖情感关系、职场成长、读书分享、生活感悟四个方向）",
   "all_sources_failed": false,
   "platforms": {
@@ -20,78 +20,78 @@
       "count": 20,
       "items": [
         {
-          "title": "神舟23号载人飞船返回纪实",
-          "hot": "578659",
+          "title": "习近平为金正恩举行欢迎仪式",
+          "hot": "4033536",
           "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221213/eaf2dd702d7cc14d8d9511190245d057/lrx9rnKo24.png"
         },
         {
-          "title": "回顾ChatGPT问世初年大模型竞争",
-          "hot": "527060",
+          "title": "金正恩首次对中国进行国事访问",
+          "hot": "3903558",
+          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221213/eaf2dd702d7cc14d8d9511190245d057/lrx9rnKo24.png"
+        },
+        {
+          "title": "NiKo BLAST 香港站Vlog",
+          "hot": "3688310",
+          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20240304/fbb6ffcfd09815bd66290b6b7bde1196/OBQYPHMTcv.png"
+        },
+        {
+          "title": "中餐申遗成功",
+          "hot": "2319333",
+          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221213/eaf2dd702d7cc14d8d9511190245d057/lrx9rnKo24.png"
+        },
+        {
+          "title": "首位外籍航天员到访纪实",
+          "hot": "1328166",
           "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221118/eaf2dd702d7cc14d8d9511190245d057/UF7B1wVKT2.png"
         },
         {
-          "title": "纸质短剧入侵校园如何监管",
-          "hot": "395052",
+          "title": "Mongolz NAVI",
+          "hot": "1185451",
+          "url": "https://i0.hdslb.com/bfs/activity-plat/static/20251027/aafcb8031fd171c428daaa9b45867226/VaxAnHMq6w.gif"
+        },
+        {
+          "title": "韩国考生为何能大规模AI作弊",
+          "hot": "823821",
           "url": ""
         },
         {
-          "title": "5小时回顾GTA发展史",
-          "hot": "389970",
-          "url": ""
-        },
-        {
-          "title": "丁俊晖6-5逆转卡特",
-          "hot": "383912",
+          "title": "2026年十大流行语出炉",
+          "hot": "816743",
           "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221118/eaf2dd702d7cc14d8d9511190245d057/UF7B1wVKT2.png"
         },
         {
-          "title": "一个视频讲完复联5前史",
-          "hot": "383106",
+          "title": "AI短剧走红为什么仍在亏本",
+          "hot": "708217",
           "url": ""
         },
         {
-          "title": "掘金为何从冠军掉到西部第八",
-          "hot": "378697",
+          "title": "RSG夺得烽火世界杯总冠军",
+          "hot": "640306",
           "url": ""
         },
         {
-          "title": "蹲妹回应GTA6神级转场配乐",
-          "hot": "374940",
-          "url": ""
-        },
-        {
-          "title": "读懂167年数学圣杯黎曼猜想",
-          "hot": "357137",
-          "url": ""
-        },
-        {
-          "title": "德国要求欧盟援乌原因何在",
-          "hot": "354725",
-          "url": ""
-        },
-        {
-          "title": "我国成功发射一箭四星",
-          "hot": "354680",
-          "url": ""
-        },
-        {
-          "title": "长剧短剧化能救影视寒冬吗",
-          "hot": "354583",
+          "title": "挑战绝区零fes一小时集邮七百人",
+          "hot": "640305",
           "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221118/eaf2dd702d7cc14d8d9511190245d057/UF7B1wVKT2.png"
         },
         {
-          "title": "王者赵怀真玩法升级爆料",
-          "hot": "354211",
+          "title": "三角洲SR3M改法教学",
+          "hot": "640303",
+          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221118/eaf2dd702d7cc14d8d9511190245d057/UF7B1wVKT2.png"
+        },
+        {
+          "title": "AI能攻克物理学难题吗",
+          "hot": "640302",
           "url": ""
         },
         {
-          "title": "绝区零fes现场COS梦露蹲",
-          "hot": "353258",
+          "title": "万字解析悬崖小屋对话",
+          "hot": "640301",
           "url": ""
         },
         {
-          "title": "西班牙首相桑切斯为何败选",
-          "hot": "351058",
+          "title": "歌剧老师评后会友期艺人唱功",
+          "hot": "640300",
           "url": ""
         }
       ]
@@ -107,84 +107,84 @@
   },
   "ai_rewrite": [
     {
-      "orig_title": "神舟23号载人飞船返回纪实",
-      "new_title": "神舟回家：女性的人生返航",
-      "track": "生活感悟",
-      "adapt": "中",
-      "core_view": "人生也需要一次安全返航",
-      "hook": "神舟飞船都懂得返航，你呢？",
-      "angle": "用航天返航比喻女性暂停与回归自我",
-      "platform": "抖音"
-    },
-    {
-      "orig_title": "回顾ChatGPT问世初年大模型竞争",
-      "new_title": "AI都在迭代，你凭什么不成长",
-      "track": "职场成长",
-      "adapt": "高",
-      "core_view": "不迭代的女性正在被时代淘汰",
-      "hook": "ChatGPT一年进化十次，你呢？",
-      "angle": "用大模型竞争类比女性职场迭代焦虑",
-      "platform": "B站"
-    },
-    {
-      "orig_title": "纸质短剧入侵校园如何监管",
-      "new_title": "别让廉价爽感毁掉你的大脑",
+      "orig_title": "中餐申遗成功",
+      "new_title": "中餐申遗成功，女人也该为自己申遗",
       "track": "生活感悟",
       "adapt": "高",
-      "core_view": "沉迷爽感是女性成长最大陷阱",
-      "hook": "你刷的每一集短剧，都在偷走你",
-      "angle": "从短剧入侵谈女性注意力管理与深度成长",
+      "core_view": "别把自己活成附属品",
+      "hook": "中餐都申遗成功了，你呢？还在等谁来认可你？",
+      "angle": "从文化被世界认可，类比女性自我价值的确认与发声",
       "platform": "微博"
     },
     {
-      "orig_title": "5小时回顾GTA发展史",
-      "new_title": "5小时能看完GTA，你的人生呢",
+      "orig_title": "2026年十大流行语出炉",
+      "new_title": "流行语里藏着女人的集体情绪",
       "track": "生活感悟",
-      "adapt": "中",
-      "core_view": "别把时间喂给别人的故事",
-      "hook": "有人花5小时看游戏史，你呢？",
-      "angle": "用时间投入反思女性时间分配与自我投资",
-      "platform": "B站"
+      "adapt": "高",
+      "core_view": "语言是女性情绪的镜子",
+      "hook": "2026十大流行语，有一半在说女人的心事。",
+      "angle": "从流行语拆解当代女性的集体焦虑与觉醒",
+      "platform": "微博"
     },
     {
-      "orig_title": "丁俊晖6-5逆转卡特",
-      "new_title": "丁俊晖逆转教你翻盘人生",
+      "orig_title": "AI短剧走红为什么仍在亏本",
+      "new_title": "再红的AI短剧也逃不过亏本",
       "track": "职场成长",
       "adapt": "高",
-      "core_view": "最后关头不认输才是真本事",
-      "hook": "6比5落后逆转，她凭什么翻盘？",
-      "angle": "用体育逆转谈女性职场低谷翻盘心态",
+      "core_view": "流量不等于价值",
+      "hook": "AI短剧爆火却亏本，像极了你拼命讨好却不被珍惜。",
+      "angle": "用AI短剧的流量困境类比女性职场中的无效努力",
       "platform": "抖音"
     },
     {
-      "orig_title": "读懂167年数学圣杯黎曼猜想",
-      "new_title": "167年难题教我慢下来成长",
-      "track": "读书分享",
+      "orig_title": "万字解析悬崖小屋对话",
+      "new_title": "悬崖小屋那场对话，女人都该看",
+      "track": "情感关系",
       "adapt": "高",
-      "core_view": "真正的成长都急不得",
-      "hook": "一个数学难题熬了167年，你急什么？",
-      "angle": "用黎曼猜想谈女性长期主义与耐心成长",
+      "core_view": "深度沟通才是关系的解药",
+      "hook": "万字解析悬崖小屋，我看完只想到一个字：说。",
+      "angle": "从深度对话解析切入亲密关系中的沟通断层",
       "platform": "B站"
     },
     {
-      "orig_title": "长剧短剧化能救影视寒冬吗",
-      "new_title": "长剧短剧化，像极了焦虑的你",
+      "orig_title": "韩国考生为何能大规模AI作弊",
+      "new_title": "韩国考生AI作弊，捷径是最远的路",
+      "track": "读书分享",
+      "adapt": "中",
+      "core_view": "走捷径的人终将绕远路",
+      "hook": "韩国考生用AI作弊，你以为占了便宜其实输了自己。",
+      "angle": "从作弊现象谈成长路上没有捷径，读书是慢功夫",
+      "platform": "知乎"
+    },
+    {
+      "orig_title": "AI能攻克物理学难题吗",
+      "new_title": "AI能解物理难题，解不了你的心结",
       "track": "情感关系",
       "adapt": "中",
-      "core_view": "别把人生压缩成碎片爽感",
-      "hook": "长剧开始短剧化，你也在加速吗？",
-      "angle": "用影视短剧化比喻女性情感关系中的快餐化",
-      "platform": "微博"
+      "core_view": "情感的事AI替不了你",
+      "hook": "AI都能攻克物理难题了，可你的心结还得自己解。",
+      "angle": "从AI能力边界反衬女性情感自愈的不可替代性",
+      "platform": "知乎"
     },
     {
-      "orig_title": "掘金为何从冠军掉到西部第八",
-      "new_title": "冠军掉到第八，你慌什么",
+      "orig_title": "首位外籍航天员到访纪实",
+      "new_title": "首位外籍航天员教会女人的事",
       "track": "职场成长",
-      "adapt": "高",
-      "core_view": "跌下神坛是重建的开始",
-      "hook": "冠军都能掉到第八，你怕什么低谷？",
-      "angle": "用球队滑坡谈女性职场失速后的重建",
+      "adapt": "中",
+      "core_view": "敢做第一个才有位置",
+      "hook": "首位外籍航天员到访，她的第一步走了多少年？",
+      "angle": "从‘首位’身份切入女性职场破局与勇气",
       "platform": "抖音"
+    },
+    {
+      "orig_title": "挑战绝区零fes一小时集邮七百人",
+      "new_title": "一小时集邮七百人，你在集什么",
+      "track": "生活感悟",
+      "adapt": "中",
+      "core_view": "别用忙碌填满空虚",
+      "hook": "一小时集邮七百人，你有多久没好好集自己了？",
+      "angle": "从极限挑战的‘集邮’隐喻女性用忙碌逃避自我",
+      "platform": "B站"
     }
   ],
   "ai_status": "success"
