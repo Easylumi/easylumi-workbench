@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-30",
-  "update_time": "2026-11-30 13:31:44",
+  "date": "2026-12-01",
+  "update_time": "2026-12-01 09:05:52",
   "track": "女性成长、励志、口播（涵盖情感关系、职场成长、读书分享、生活感悟四个方向）",
   "all_sources_failed": false,
   "platforms": {
@@ -20,78 +20,78 @@
       "count": 20,
       "items": [
         {
-          "title": "神舟二十三号飞船成功着陆",
-          "hot": "1491581",
+          "title": "神舟23号载人飞船返回纪实",
+          "hot": "578659",
           "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221213/eaf2dd702d7cc14d8d9511190245d057/lrx9rnKo24.png"
         },
         {
-          "title": "金正恩将访华",
-          "hot": "1361180",
-          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221213/eaf2dd702d7cc14d8d9511190245d057/lrx9rnKo24.png"
-        },
-        {
-          "title": "LVG贴纸收入人均仅30美元",
-          "hot": "865879",
+          "title": "回顾ChatGPT问世初年大模型竞争",
+          "hot": "527060",
           "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221118/eaf2dd702d7cc14d8d9511190245d057/UF7B1wVKT2.png"
         },
         {
-          "title": "本届菲奖会是最后的纯人类得主吗",
-          "hot": "641812",
+          "title": "纸质短剧入侵校园如何监管",
+          "hot": "395052",
           "url": ""
         },
         {
-          "title": "勇士压哨绝杀快船",
-          "hot": "577036",
+          "title": "5小时回顾GTA发展史",
+          "hot": "389970",
           "url": ""
         },
         {
-          "title": "看许飞厉娜互动我的内心belike",
-          "hot": "574021",
+          "title": "丁俊晖6-5逆转卡特",
+          "hot": "383912",
           "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221118/eaf2dd702d7cc14d8d9511190245d057/UF7B1wVKT2.png"
         },
         {
-          "title": "Major第三阶段夺冠形势分析",
-          "hot": "545135",
-          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221118/eaf2dd702d7cc14d8d9511190245d057/UF7B1wVKT2.png"
-        },
-        {
-          "title": "文班40分轻取凯尔特人",
-          "hot": "479140",
+          "title": "一个视频讲完复联5前史",
+          "hot": "383106",
           "url": ""
         },
         {
-          "title": "一个视频带你看蓝箭航天基地",
-          "hot": "445135",
+          "title": "掘金为何从冠军掉到西部第八",
+          "hot": "378697",
           "url": ""
         },
         {
-          "title": "中国制造如何应对AI转型浪潮",
-          "hot": "426359",
+          "title": "蹲妹回应GTA6神级转场配乐",
+          "hot": "374940",
           "url": ""
         },
         {
-          "title": "少女前线蓝蝶契约测试PV",
-          "hot": "426358",
-          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221118/eaf2dd702d7cc14d8d9511190245d057/UF7B1wVKT2.png"
+          "title": "读懂167年数学圣杯黎曼猜想",
+          "hot": "357137",
+          "url": ""
         },
         {
-          "title": "明日方舟莫菲丝技能展示PV",
-          "hot": "426356",
+          "title": "德国要求欧盟援乌原因何在",
+          "hot": "354725",
           "url": ""
         },
         {
           "title": "我国成功发射一箭四星",
-          "hot": "426355",
+          "hot": "354680",
           "url": ""
         },
         {
-          "title": "PLAVE RIIZE跨次元合作曲",
-          "hot": "426354",
+          "title": "长剧短剧化能救影视寒冬吗",
+          "hot": "354583",
           "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221118/eaf2dd702d7cc14d8d9511190245d057/UF7B1wVKT2.png"
         },
         {
-          "title": "提出黎曼猜想的黎曼啥来头",
-          "hot": "426353",
+          "title": "王者赵怀真玩法升级爆料",
+          "hot": "354211",
+          "url": ""
+        },
+        {
+          "title": "绝区零fes现场COS梦露蹲",
+          "hot": "353258",
+          "url": ""
+        },
+        {
+          "title": "西班牙首相桑切斯为何败选",
+          "hot": "351058",
           "url": ""
         }
       ]
@@ -107,84 +107,84 @@
   },
   "ai_rewrite": [
     {
-      "orig_title": "LVG贴纸收入人均仅30美元",
-      "new_title": "人均30美元，努力被低估了？",
-      "track": "职场成长",
-      "adapt": "高",
-      "core_view": "别让数字定义你的真实价值",
-      "hook": "人均收入30美元，你还觉得努力有用吗？",
-      "angle": "从收入数据切入女性职场价值感与自我定价",
-      "platform": "微博"
-    },
-    {
-      "orig_title": "本届菲奖会是最后的纯人类得主吗",
-      "new_title": "AI时代，女性还拼什么？",
-      "track": "职场成长",
-      "adapt": "高",
-      "core_view": "不可替代的是人的温度与创造力",
-      "hook": "AI都能拿大奖了，女人的核心竞争力是什么？",
-      "angle": "借AI取代焦虑谈女性不可替代的软实力",
-      "platform": "微博"
-    },
-    {
-      "orig_title": "中国制造如何应对AI转型浪潮",
-      "new_title": "AI浪潮下，女人别被淘汰",
-      "track": "职场成长",
-      "adapt": "高",
-      "core_view": "拥抱变化才是女性最好的底气",
-      "hook": "AI转型浪潮来了，你还在原地焦虑吗？",
-      "angle": "从产业转型映射女性职场升级与学习力",
-      "platform": "微博"
-    },
-    {
-      "orig_title": "看许飞厉娜互动我的内心belike",
-      "new_title": "成年人的友情，越走越淡？",
-      "track": "情感关系",
-      "adapt": "高",
-      "core_view": "真正的友情经得起时间沉淀",
-      "hook": "看她们互动，我突然想起了那个走散的人",
-      "angle": "借明星友情互动谈女性成年后的关系维系",
-      "platform": "微博"
-    },
-    {
-      "orig_title": "提出黎曼猜想的黎曼啥来头",
-      "new_title": "天才背后，藏着怎样的坚持",
-      "track": "读书分享",
-      "adapt": "中",
-      "core_view": "所有天才都是长期主义的胜利",
-      "hook": "一个困扰人类百年的猜想，背后是什么人？",
-      "angle": "从数学家故事切入女性坚持与长期成长",
-      "platform": "微博"
-    },
-    {
-      "orig_title": "一个视频带你看蓝箭航天基地",
-      "new_title": "把热爱做到极致，才是浪漫",
+      "orig_title": "神舟23号载人飞船返回纪实",
+      "new_title": "神舟回家：女性的人生返航",
       "track": "生活感悟",
       "adapt": "中",
-      "core_view": "认真做事的人自带光芒",
-      "hook": "有人把热爱做到极致，你呢？",
-      "angle": "从航天人专注切入女性找到热爱的力量",
+      "core_view": "人生也需要一次安全返航",
+      "hook": "神舟飞船都懂得返航，你呢？",
+      "angle": "用航天返航比喻女性暂停与回归自我",
       "platform": "抖音"
     },
     {
-      "orig_title": "我国成功发射一箭四星",
-      "new_title": "一箭四星，女人也能多点开花",
+      "orig_title": "回顾ChatGPT问世初年大模型竞争",
+      "new_title": "AI都在迭代，你凭什么不成长",
+      "track": "职场成长",
+      "adapt": "高",
+      "core_view": "不迭代的女性正在被时代淘汰",
+      "hook": "ChatGPT一年进化十次，你呢？",
+      "angle": "用大模型竞争类比女性职场迭代焦虑",
+      "platform": "B站"
+    },
+    {
+      "orig_title": "纸质短剧入侵校园如何监管",
+      "new_title": "别让廉价爽感毁掉你的大脑",
       "track": "生活感悟",
-      "adapt": "中",
-      "core_view": "人生不必只走一条路",
-      "hook": "一箭四星成功，女人也可以多线开花",
-      "angle": "借一箭四星谈女性多元发展与人生可能性",
+      "adapt": "高",
+      "core_view": "沉迷爽感是女性成长最大陷阱",
+      "hook": "你刷的每一集短剧，都在偷走你",
+      "angle": "从短剧入侵谈女性注意力管理与深度成长",
       "platform": "微博"
     },
     {
-      "orig_title": "勇士压哨绝杀快船",
-      "new_title": "最后一秒，别提前认输",
+      "orig_title": "5小时回顾GTA发展史",
+      "new_title": "5小时能看完GTA，你的人生呢",
       "track": "生活感悟",
       "adapt": "中",
-      "core_view": "不到最后一刻永远别放弃",
-      "hook": "压哨绝杀的那一秒，像极了不认输的你",
-      "angle": "从绝杀瞬间谈女性在低谷时的坚持与翻盘",
+      "core_view": "别把时间喂给别人的故事",
+      "hook": "有人花5小时看游戏史，你呢？",
+      "angle": "用时间投入反思女性时间分配与自我投资",
+      "platform": "B站"
+    },
+    {
+      "orig_title": "丁俊晖6-5逆转卡特",
+      "new_title": "丁俊晖逆转教你翻盘人生",
+      "track": "职场成长",
+      "adapt": "高",
+      "core_view": "最后关头不认输才是真本事",
+      "hook": "6比5落后逆转，她凭什么翻盘？",
+      "angle": "用体育逆转谈女性职场低谷翻盘心态",
+      "platform": "抖音"
+    },
+    {
+      "orig_title": "读懂167年数学圣杯黎曼猜想",
+      "new_title": "167年难题教我慢下来成长",
+      "track": "读书分享",
+      "adapt": "高",
+      "core_view": "真正的成长都急不得",
+      "hook": "一个数学难题熬了167年，你急什么？",
+      "angle": "用黎曼猜想谈女性长期主义与耐心成长",
+      "platform": "B站"
+    },
+    {
+      "orig_title": "长剧短剧化能救影视寒冬吗",
+      "new_title": "长剧短剧化，像极了焦虑的你",
+      "track": "情感关系",
+      "adapt": "中",
+      "core_view": "别把人生压缩成碎片爽感",
+      "hook": "长剧开始短剧化，你也在加速吗？",
+      "angle": "用影视短剧化比喻女性情感关系中的快餐化",
       "platform": "微博"
+    },
+    {
+      "orig_title": "掘金为何从冠军掉到西部第八",
+      "new_title": "冠军掉到第八，你慌什么",
+      "track": "职场成长",
+      "adapt": "高",
+      "core_view": "跌下神坛是重建的开始",
+      "hook": "冠军都能掉到第八，你怕什么低谷？",
+      "angle": "用球队滑坡谈女性职场失速后的重建",
+      "platform": "抖音"
     }
   ],
   "ai_status": "success"
