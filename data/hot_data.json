@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-02",
-  "update_time": "2026-12-02 18:08:15",
+  "date": "2026-12-03",
+  "update_time": "2026-12-03 03:31:27",
   "track": "女性成长、励志、口播（涵盖情感关系、职场成长、读书分享、生活感悟四个方向）",
   "all_sources_failed": false,
   "platforms": {
@@ -21,77 +21,77 @@
       "items": [
         {
           "title": "习近平和彭丽媛同金正恩夫妇茶叙",
-          "hot": "1685545",
+          "hot": "917802",
           "url": ""
         },
         {
-          "title": "中国人的一日三餐为何成了非遗",
-          "hot": "1669275",
+          "title": "中餐为什么能申遗成功",
+          "hot": "884812",
           "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221213/eaf2dd702d7cc14d8d9511190245d057/lrx9rnKo24.png"
         },
         {
-          "title": "DeepSeek为什么坚持国产化",
-          "hot": "1557949",
-          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20240304/fbb6ffcfd09815bd66290b6b7bde1196/OBQYPHMTcv.png"
+          "title": "中国人形机器兵首次亮相",
+          "hot": "850131",
+          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221213/eaf2dd702d7cc14d8d9511190245d057/lrx9rnKo24.png"
         },
         {
-          "title": "Vitality G2",
-          "hot": "1246505",
-          "url": "https://i0.hdslb.com/bfs/activity-plat/static/20251027/aafcb8031fd171c428daaa9b45867226/VaxAnHMq6w.gif"
+          "title": "饼叔联动两岸青年聊生活与选择",
+          "hot": "339676",
+          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221213/eaf2dd702d7cc14d8d9511190245d057/lrx9rnKo24.png"
         },
         {
-          "title": "15支CS战队深陷解散传闻",
-          "hot": "866994",
+          "title": "湖南省委原书记沈晓明被查",
+          "hot": "314968",
+          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221213/eaf2dd702d7cc14d8d9511190245d057/lrx9rnKo24.png"
+        },
+        {
+          "title": "13支Major战队联名致信V社",
+          "hot": "220604",
           "url": ""
         },
         {
-          "title": "游乐王子老了怎么办",
-          "hot": "866449",
-          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221117/eaf2dd702d7cc14d8d9511190245d057/EeuqbMwao9.png"
-        },
-        {
-          "title": "前国足主帅米卢盛赞赵松源",
-          "hot": "864386",
-          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221118/eaf2dd702d7cc14d8d9511190245d057/UF7B1wVKT2.png"
-        },
-        {
-          "title": "李大霄缅怀巴菲特",
-          "hot": "852593",
+          "title": "微短剧治理划定了哪些红线",
+          "hot": "210144",
           "url": ""
         },
         {
-          "title": "詹姆斯翻身后仰绝杀灰熊",
-          "hot": "816610",
+          "title": "魔王Donk赢得Major开门红",
+          "hot": "184031",
           "url": ""
         },
         {
-          "title": "回顾巴菲特的传奇一生",
-          "hot": "812444",
-          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20240304/fbb6ffcfd09815bd66290b6b7bde1196/OBQYPHMTcv.png"
+          "title": "我们今天吃的午饭都是非遗",
+          "hot": "157088",
+          "url": ""
+        },
+        {
+          "title": "唐钱婷打破女子100米蛙泳世界纪录",
+          "hot": "148978",
+          "url": ""
         },
         {
           "title": "巴菲特去世",
-          "hot": "765886",
+          "hot": "148977",
           "url": ""
         },
         {
           "title": "伏地魔和谁天下第一好",
-          "hot": "699439",
+          "hot": "148975",
           "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221117/eaf2dd702d7cc14d8d9511190245d057/EeuqbMwao9.png"
         },
         {
           "title": "印度版游乐王子求解药",
-          "hot": "699438",
+          "hot": "148974",
           "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221117/eaf2dd702d7cc14d8d9511190245d057/EeuqbMwao9.png"
         },
         {
-          "title": "花费86亿Token制作流浪地球",
-          "hot": "699436",
-          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221118/eaf2dd702d7cc14d8d9511190245d057/UF7B1wVKT2.png"
+          "title": "拉尼亚公测PV",
+          "hot": "148973",
+          "url": ""
         },
         {
-          "title": "称重快餐关店近5万家原因何在",
-          "hot": "699435",
+          "title": "用实证复盘厉娜许飞矛盾始末",
+          "hot": "148972",
           "url": ""
         }
       ]
@@ -107,84 +107,84 @@
   },
   "ai_rewrite": [
     {
-      "orig_title": "巴菲特去世",
-      "new_title": "巴菲特留给女人的3条忠告",
-      "track": "读书分享",
-      "adapt": "高",
-      "core_view": "女人最该投资的是自己",
-      "hook": "巴菲特走了，但他留给女人的这句话，值得你听三遍。",
-      "angle": "从巴菲特投资哲学中提炼女性自我投资与长期主义",
-      "platform": "微博"
-    },
-    {
-      "orig_title": "回顾巴菲特的传奇一生",
-      "new_title": "94岁巴菲特的婚姻真相",
+      "orig_title": "习近平和彭丽媛同金正恩夫妇茶叙",
+      "new_title": "看懂了茶叙，就看懂了婚姻",
       "track": "情感关系",
-      "adapt": "高",
-      "core_view": "好的关系是彼此成就不是牺牲",
-      "hook": "巴菲特妻子说过一句话，点醒了无数在婚姻里委屈的女人。",
-      "angle": "借巴菲特与两任妻子的关系故事切入女性婚姻中的自我价值",
-      "platform": "微博"
-    },
-    {
-      "orig_title": "李大霄缅怀巴菲特",
-      "new_title": "为什么劝女人别把命运交给别人",
-      "track": "职场成长",
       "adapt": "中",
-      "core_view": "靠谁都不如靠自己手里的筹码",
-      "hook": "连股神都走了，你还敢把人生押在别人身上吗？",
-      "angle": "从投资思维类比女性经济独立与人生掌控权",
+      "core_view": "好的关系都是慢慢聊出来的",
+      "hook": "为什么越是高层次的人，越重视一顿茶？",
+      "angle": "从茶叙礼仪切入，聊亲密关系中的仪式感与平等对话",
       "platform": "微博"
     },
     {
-      "orig_title": "中国人的一日三餐为何成了非遗",
-      "new_title": "会做饭的女人到底赢在哪",
+      "orig_title": "中餐为什么能申遗成功",
+      "new_title": "中餐申遗成功，女人该懂的道理",
       "track": "生活感悟",
       "adapt": "高",
-      "core_view": "认真吃饭是对生活最大的诚意",
-      "hook": "一日三餐成了非遗，可多少女人忙到忘了好好吃饭。",
-      "angle": "从三餐非遗切入女性在忙碌中重建生活仪式感与自我关怀",
+      "core_view": "慢功夫才是真底气",
+      "hook": "一道菜能申遗成功，靠的从来不是快。",
+      "angle": "从饮食文化切入女性成长，谈长期主义与沉淀的力量",
       "platform": "抖音"
     },
     {
-      "orig_title": "称重快餐关店近5万家原因何在",
-      "new_title": "5万家店倒闭给女人的警示",
+      "orig_title": "中国人形机器兵首次亮相",
+      "new_title": "机器人来了，女人更该练这个",
       "track": "职场成长",
-      "adapt": "中",
-      "core_view": "没有核心竞争力迟早被淘汰",
-      "hook": "5万家快餐店倒闭，暴露了一个女人也逃不掉的真相。",
-      "angle": "用快餐行业洗牌类比女性职场不可替代性的打造",
-      "platform": "抖音"
-    },
-    {
-      "orig_title": "DeepSeek为什么坚持国产化",
-      "new_title": "女人为什么一定要有自己的底牌",
-      "track": "职场成长",
-      "adapt": "中",
-      "core_view": "核心技术要自主人生也是",
-      "hook": "DeepSeek坚持国产化，女人更该坚持的一件事是什么？",
-      "angle": "从科技自主可控类比女性能力与经济的独立自主",
+      "adapt": "高",
+      "core_view": "不可替代性才是护城河",
+      "hook": "机器人都会站岗了，你还在拼体力？",
+      "angle": "从人形机器人切入，谈女性职场中不可被替代的软实力",
       "platform": "微博"
     },
     {
-      "orig_title": "15支CS战队深陷解散传闻",
-      "new_title": "团队散了才懂的女人清醒课",
+      "orig_title": "饼叔联动两岸青年聊生活与选择",
+      "new_title": "聊完选择，我劝女人别将就",
+      "track": "情感关系",
+      "adapt": "高",
+      "core_view": "选择比努力更决定人生",
+      "hook": "两岸青年聊选择，聊哭了一群女人。",
+      "angle": "从青年对话切入，谈女性人生岔路口的取舍与勇气",
+      "platform": "B站"
+    },
+    {
+      "orig_title": "湖南省委原书记沈晓明被查",
+      "new_title": "从落马高官看女人识人眼光",
       "track": "情感关系",
       "adapt": "中",
-      "core_view": "别把归属感全押在一个人身上",
-      "hook": "15支战队说散就散，你还把全部安全感交给别人吗？",
-      "angle": "从团队解散切入女性在关系中的安全感自建",
+      "core_view": "看人要看底线不看光环",
+      "hook": "一个人爬得多高，不如看他守不守得住。",
+      "angle": "从反腐新闻切入，谈女性择偶与职场识人的底线思维",
       "platform": "微博"
     },
     {
-      "orig_title": "花费86亿Token制作流浪地球",
-      "new_title": "普通女人也能拍出自己的大片",
-      "track": "励志感悟",
-      "adapt": "中",
-      "core_view": "敢想敢做人生就是自己的作品",
-      "hook": "有人花86亿Token拍电影，你的人生剧本谁来写？",
-      "angle": "从AI制作大片切入女性主动书写人生剧本的勇气",
+      "orig_title": "13支Major战队联名致信V社",
+      "new_title": "13支战队联名，女人也该抱团",
+      "track": "职场成长",
+      "adapt": "高",
+      "core_view": "会联合的人才不被拿捏",
+      "hook": "13支战队一起发声，才换来重视。",
+      "angle": "从电竞联名切入，谈女性职场中抱团争取权益的智慧",
+      "platform": "微博"
+    },
+    {
+      "orig_title": "微短剧治理划定了哪些红线",
+      "new_title": "短剧划红线，女人别踩这些坑",
+      "track": "生活感悟",
+      "adapt": "高",
+      "core_view": "守住底线才走得长远",
+      "hook": "短剧被划红线了，你的生活有没有红线？",
+      "angle": "从短剧治理切入，谈女性生活中的边界感与自律",
       "platform": "抖音"
+    },
+    {
+      "orig_title": "唐钱婷打破女子100米蛙泳世界纪录",
+      "new_title": "唐钱婷破纪录，女人都该学她",
+      "track": "职场成长",
+      "adapt": "高",
+      "core_view": "突破自己才是真冠军",
+      "hook": "她破的不是纪录，是所有人对她的定义。",
+      "angle": "从破纪录切入，谈女性如何打破天花板与自我设限",
+      "platform": "微博"
     }
   ],
   "ai_status": "success"
