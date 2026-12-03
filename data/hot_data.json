@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-03",
-  "update_time": "2026-12-03 22:29:36",
+  "date": "2026-12-04",
+  "update_time": "2026-12-04 07:05:53",
   "track": "女性成长、励志、口播（涵盖情感关系、职场成长、读书分享、生活感悟四个方向）",
   "all_sources_failed": false,
   "platforms": {
@@ -21,78 +21,78 @@
       "items": [
         {
           "title": "60秒回顾金正恩对中国进行国事访问",
-          "hot": "2829576",
+          "hot": "2414469",
           "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221213/eaf2dd702d7cc14d8d9511190245d057/lrx9rnKo24.png"
         },
         {
           "title": "金正恩参观天津港",
-          "hot": "2816101",
+          "hot": "2358683",
           "url": ""
         },
         {
-          "title": "DeepSeek发布风险管理政策摘要",
-          "hot": "2623865",
+          "title": "Viper 今后继续为彼此加油",
+          "hot": "2230662",
           "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221213/eaf2dd702d7cc14d8d9511190245d057/lrx9rnKo24.png"
         },
         {
           "title": "BLG官宣Viper离队",
-          "hot": "2455755",
-          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221118/eaf2dd702d7cc14d8d9511190245d057/UF7B1wVKT2.png"
+          "hot": "502988",
+          "url": ""
         },
         {
           "title": "爱情公寓幕后花絮",
-          "hot": "2028470",
+          "hot": "485143",
           "url": "http://i0.hdslb.com/bfs/activity-plat/static/20240304/fbb6ffcfd09815bd66290b6b7bde1196/OBQYPHMTcv.png"
         },
         {
-          "title": "华强买瓜剧组的日常",
-          "hot": "1994145",
-          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221117/eaf2dd702d7cc14d8d9511190245d057/EeuqbMwao9.png"
+          "title": "两广多地迎来12月最热一天",
+          "hot": "395115",
+          "url": ""
         },
         {
-          "title": "攻击无人机家族迎来新成员",
-          "hot": "1850160",
+          "title": "感谢Viper陪我们走过这个赛季",
+          "hot": "380465",
+          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20240304/fbb6ffcfd09815bd66290b6b7bde1196/OBQYPHMTcv.png"
+        },
+        {
+          "title": "RTX5080跌幅有多猛",
+          "hot": "339520",
+          "url": ""
+        },
+        {
+          "title": "UP主做锦绣山河庆中餐申遗",
+          "hot": "324529",
           "url": ""
         },
         {
           "title": "张展硕打破400米自由泳世界纪录",
-          "hot": "1635930",
-          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221118/eaf2dd702d7cc14d8d9511190245d057/UF7B1wVKT2.png"
-        },
-        {
-          "title": "九尾选无畏去荒岛因为卡颜",
-          "hot": "1535285",
+          "hot": "299927",
           "url": ""
         },
         {
-          "title": "后AI时代如何衡量人的价值",
-          "hot": "1197205",
+          "title": "巴菲特去世",
+          "hot": "299925",
           "url": ""
         },
         {
-          "title": "把电影讲给盲人听是种什么体验",
-          "hot": "1197203",
+          "title": "饼叔联动两岸青年聊生活与选择",
+          "hot": "299923",
           "url": ""
-        },
-        {
-          "title": "库洛新游不完全燃烧PV",
-          "hot": "1197201",
-          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20240304/fbb6ffcfd09815bd66290b6b7bde1196/0ZVm0aB2HV.png"
-        },
-        {
-          "title": "库洛新游不完全燃烧藏了多少细节",
-          "hot": "1197198",
-          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221118/eaf2dd702d7cc14d8d9511190245d057/UF7B1wVKT2.png"
-        },
-        {
-          "title": "三角洲蝶首款皮肤实机展示",
-          "hot": "1197175",
-          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221118/eaf2dd702d7cc14d8d9511190245d057/UF7B1wVKT2.png"
         },
         {
           "title": "火影手游神威卡带初爆料",
-          "hot": "1196646",
-          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221118/eaf2dd702d7cc14d8d9511190245d057/UF7B1wVKT2.png"
+          "hot": "299922",
+          "url": ""
+        },
+        {
+          "title": "杨迪张颜齐对抗路友谊开聊",
+          "hot": "299919",
+          "url": ""
+        },
+        {
+          "title": "宋老虎遇见多动症刘华强",
+          "hot": "299583",
+          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221117/eaf2dd702d7cc14d8d9511190245d057/EeuqbMwao9.png"
         }
       ]
     },
@@ -107,84 +107,104 @@
   },
   "ai_rewrite": [
     {
-      "orig_title": "后AI时代如何衡量人的价值",
-      "new_title": "AI越强，女人越要守住这点",
+      "orig_title": "60秒回顾金正恩对中国进行国事访问",
+      "new_title": "60秒看清谁在掌控节奏",
       "track": "职场成长",
-      "adapt": "高",
-      "core_view": "不可替代性来自情感与创造力",
-      "hook": "AI都能写稿了，你拿什么立足？",
-      "angle": "从女性职场焦虑切入，谈AI时代女性的独特价值",
-      "platform": "微博"
-    },
-    {
-      "orig_title": "把电影讲给盲人听是种什么体验",
-      "new_title": "她把电影讲给盲人听，治愈了自己",
-      "track": "生活感悟",
-      "adapt": "高",
-      "core_view": "被需要的价值感治愈内耗",
-      "hook": "有一种治愈，叫被别人需要。",
-      "angle": "从助人者视角切入女性自我价值与情绪疗愈",
+      "adapt": "中",
+      "core_view": "主动权来自长期布局",
+      "hook": "60秒能看完一场访问，但你看懂背后的节奏了吗？",
+      "angle": "从外交节奏切入女性职场主动权与长期布局",
       "platform": "抖音"
     },
     {
-      "orig_title": "张展硕打破400米自由泳世界纪录",
-      "new_title": "破世界纪录的少年，教会女人一件事",
+      "orig_title": "Viper 今后继续为彼此加油",
+      "new_title": "告别时最高级的体面",
+      "track": "情感关系",
+      "adapt": "高",
+      "core_view": "好好告别是成年人的必修课",
+      "hook": "他说今后继续为彼此加油，这句话戳中多少女人？",
+      "angle": "借电竞选手体面告别讲女性分手与关系结束的自我成全",
+      "platform": "微博"
+    },
+    {
+      "orig_title": "BLG官宣Viper离队",
+      "new_title": "离开错的队才有对的局",
       "track": "职场成长",
-      "adapt": "中",
-      "core_view": "长期主义才能突破天花板",
-      "hook": "他破纪录那天，我看到了坚持的答案。",
-      "angle": "用运动员故事类比女性职场长期积累与爆发",
+      "adapt": "高",
+      "core_view": "离开不合适是清醒不是失败",
+      "hook": "官宣离队被骂惨，但她转身后赢了。",
+      "angle": "从选手转会讲女性跳槽与离开消耗型环境的勇气",
       "platform": "微博"
     },
     {
       "orig_title": "爱情公寓幕后花絮",
-      "new_title": "爱情公寓教会我的爱情真相",
+      "new_title": "笑着看剧哭着看自己",
       "track": "情感关系",
-      "adapt": "高",
-      "core_view": "好的关系是彼此成就而非消耗",
-      "hook": "重看爱情公寓，我哭的不是剧情。",
-      "angle": "借经典剧回忆杀谈女性在关系中的成长觉醒",
+      "adapt": "中",
+      "core_view": "青春里我们都曾爱错人",
+      "hook": "爱情公寓花絮一出，评论区全是女人的青春。",
+      "angle": "借经典剧回忆杀切入女性青春情感复盘与成长",
       "platform": "抖音"
     },
     {
-      "orig_title": "华强买瓜剧组的日常",
-      "new_title": "华强买瓜背后，藏着女人的底气",
+      "orig_title": "两广多地迎来12月最热一天",
+      "new_title": "12月最热一天像极了她",
+      "track": "生活感悟",
+      "adapt": "高",
+      "core_view": "反常的暖也是生活的礼物",
+      "hook": "12月最热一天，像极了那个突然想通的你。",
+      "angle": "从反常天气切入女性打破常规、接纳生活意外的心态",
+      "platform": "微博"
+    },
+    {
+      "orig_title": "RTX5080跌幅有多猛",
+      "new_title": "价值暴跌前她早醒了",
       "track": "生活感悟",
       "adapt": "中",
-      "core_view": "会谈判的女人不吃亏",
-      "hook": "华强买瓜那段，其实是堂沟通课。",
-      "angle": "从经典片段拆解女性日常沟通与边界感",
-      "platform": "抖音"
+      "core_view": "别把价值押在会贬值的东西上",
+      "hook": "显卡暴跌被热议，但真正该醒的是女人。",
+      "angle": "借硬件贬值类比女性自我投资与不依附贬值资产",
+      "platform": "B站"
     },
     {
-      "orig_title": "九尾选无畏去荒岛因为卡颜",
-      "new_title": "荒岛选人看脸，女人择偶也该醒醒",
-      "track": "情感关系",
-      "adapt": "中",
-      "core_view": "别只看脸，要看人品与担当",
-      "hook": "选人只看脸，迟早要吃亏。",
-      "angle": "借综艺选人话题谈女性择偶的清醒标准",
-      "platform": "微博"
-    },
-    {
-      "orig_title": "DeepSeek发布风险管理政策摘要",
-      "new_title": "连AI都做风控，女人更该管好人生",
-      "track": "职场成长",
-      "adapt": "中",
-      "core_view": "人生也要做好风险管理",
-      "hook": "AI都在做风控，你的生活有预案吗？",
-      "angle": "把AI风险治理类比女性人生的规划与底线思维",
-      "platform": "微博"
-    },
-    {
-      "orig_title": "60秒回顾金正恩对中国进行国事访问",
-      "new_title": "60秒看大国博弈，女人学到格局",
+      "orig_title": "UP主做锦绣山河庆中餐申遗",
+      "new_title": "她把热爱做成了作品",
       "track": "读书分享",
-      "adapt": "低",
-      "core_view": "格局决定女人的高度",
-      "hook": "看国际新闻，我竟读出了成长课。",
-      "angle": "从时政新闻引申女性格局与视野拓展书单",
-      "platform": "抖音"
+      "adapt": "中",
+      "core_view": "把热爱做成作品就是底气",
+      "hook": "一个UP主用锦绣山河庆申遗，女人该学她什么？",
+      "angle": "从创作者坚持切入女性把兴趣沉淀为个人作品与影响力",
+      "platform": "B站"
+    },
+    {
+      "orig_title": "张展硕打破400米自由泳世界纪录",
+      "new_title": "破纪录前她游了十年",
+      "track": "职场成长",
+      "adapt": "高",
+      "core_view": "所有爆发都是长期积累",
+      "hook": "世界纪录被打破那刻，没人数过他游了多少年。",
+      "angle": "从破纪录讲女性职场厚积薄发与长期主义",
+      "platform": "微博"
+    },
+    {
+      "orig_title": "巴菲特去世",
+      "new_title": "他走了留下三句话",
+      "track": "读书分享",
+      "adapt": "高",
+      "core_view": "长期主义是最好的复利",
+      "hook": "巴菲特走了，但他留给女人的三句话还在。",
+      "angle": "借巴菲特生平提炼女性读书成长与长期主义金句",
+      "platform": "微博"
+    },
+    {
+      "orig_title": "饼叔联动两岸青年聊生活与选择",
+      "new_title": "选择比努力更早决定你",
+      "track": "生活感悟",
+      "adapt": "中",
+      "core_view": "人生岔路口选择大于努力",
+      "hook": "两岸青年聊选择，评论区女人都在说同一句话。",
+      "angle": "从青年对谈切入女性人生关键选择与自我负责",
+      "platform": "B站"
     }
   ],
   "ai_status": "success"
