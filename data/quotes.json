@@ -1,19 +1,23 @@
 {
   "quotes": [
     {
-      "text": "你不必追赶别人的节奏，你的时区里，一切准时。",
-      "en": "You don't have to chase someone else's rhythm; in your own time zone, everything is on time."
+      "text": "你不必活成别人期待的样子，你只需要活成自己安心的样子。",
+      "en": "You don't have to live up to others' expectations; you just need to live in a way that brings you peace."
     },
     {
-      "text": "温柔不是退让，是你看清生活之后，依然选择好好对待自己。",
-      "en": "Gentleness is not giving in; it's choosing to treat yourself well after seeing life clearly."
+      "text": "慢慢来，不是所有花都在春天开，但每一朵都会开。",
+      "en": "Take your time. Not all flowers bloom in spring, but every flower blooms eventually."
     },
     {
-      "text": "慢慢来，不是停滞，是让根扎得深一点，风来了才站得稳。",
-      "en": "Taking it slow is not standing still; it's letting your roots grow deeper so you can stand steady when the wind comes."
+      "text": "真正的强大，是允许自己偶尔脆弱，然后继续温柔地前行。",
+      "en": "True strength is allowing yourself to be vulnerable sometimes, then continuing to move forward gently."
     }
   ],
   "poems": [
+    {
+      "text": "行到水穷处，坐看云起时。",
+      "source": "王维《终南别业》"
+    },
     {
       "text": "莫听穿林打叶声，何妨吟啸且徐行。",
       "source": "苏轼《定风波·莫听穿林打叶声》"
@@ -21,15 +25,11 @@
     {
       "text": "山重水复疑无路，柳暗花明又一村。",
       "source": "陆游《游山西村》"
-    },
-    {
-      "text": "行到水穷处，坐看云起时。",
-      "source": "王维《终南别业》"
     }
   ],
   "daily": [
     {
-      "text": "知人者智，自知者明。",
+      "text": "知人者智，自知者明。胜人者有力，自胜者强。",
       "source": "《道德经》第三十三章"
     },
     {
@@ -37,8 +37,8 @@
       "source": "《论语·卫灵公》"
     },
     {
-      "text": "物有本末，事有终始，知所先后，则近道矣。",
-      "source": "《大学》"
+      "text": "物来顺应，未来不迎，当时不杂，既过不恋。",
+      "source": "曾国藩《曾胡治兵语录》"
     }
   ]
 }
