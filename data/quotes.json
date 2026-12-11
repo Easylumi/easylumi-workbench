@@ -1,16 +1,16 @@
 {
   "quotes": [
     {
-      "text": "你不必成为别人眼中的风景，你本身就是完整的四季。",
-      "en": "You don't have to be a scenery in others' eyes; you are a complete four seasons in yourself."
+      "text": "你不必完美，你只需要真实地站在自己这边。",
+      "en": "You don't have to be perfect; you just need to stand by yourself authentically."
     },
     {
-      "text": "慢慢来，比较快。你走的每一步，都算数。",
-      "en": "Slow down, and you'll go faster. Every step you take counts."
+      "text": "温柔不是退让，而是你终于学会先照顾好自己的感受。",
+      "en": "Gentleness is not giving in; it's finally learning to take care of your own feelings first."
     },
     {
-      "text": "允许自己偶尔停滞，那是根系在向下扎根。",
-      "en": "Allow yourself to pause sometimes; that's when your roots are growing deeper."
+      "text": "慢慢来，你走过的每一步，都在把你带向更清醒的自己。",
+      "en": "Take your time—every step you've taken is leading you to a clearer version of yourself."
     }
   ],
   "poems": [
@@ -29,7 +29,7 @@
   ],
   "daily": [
     {
-      "text": "知人者智，自知者明。胜人者有力，自胜者强。",
+      "text": "知人者智，自知者明。",
       "source": "《道德经》第三十三章"
     },
     {
@@ -37,8 +37,8 @@
       "source": "《论语·卫灵公》"
     },
     {
-      "text": "物来顺应，未来不迎，当时不杂，既过不恋。",
-      "source": "曾国藩《曾胡治兵语录》"
+      "text": "物有本末，事有终始，知所先后，则近道矣。",
+      "source": "《大学》"
     }
   ]
 }
