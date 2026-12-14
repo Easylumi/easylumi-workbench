@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "update_time": "2026-12-14 11:17:08",
+  "update_time": "2026-12-14 19:51:26",
   "track": "女性成长、励志、口播（涵盖情感关系、职场成长、读书分享、生活感悟四个方向）",
   "all_sources_failed": false,
   "platforms": {
@@ -21,78 +21,78 @@
       "items": [
         {
           "title": "习近平对甘肃会宁地震作出重要指示",
-          "hot": "10996085",
+          "hot": "593195",
           "url": ""
         },
         {
-          "title": "白银之城全球公测PV",
-          "hot": "10137444",
-          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221118/eaf2dd702d7cc14d8d9511190245d057/UF7B1wVKT2.png"
-        },
-        {
-          "title": "Anthropic明确跨对话审查",
-          "hot": "857285",
-          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221118/eaf2dd702d7cc14d8d9511190245d057/UF7B1wVKT2.png"
-        },
-        {
-          "title": "OpenAI数学团队该解散吗",
-          "hot": "376321",
-          "url": ""
-        },
-        {
-          "title": "随机抽盒3D热梗文物",
-          "hot": "362162",
+          "title": "AI被断网还能赢职业棋手吗",
+          "hot": "542821",
           "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221213/eaf2dd702d7cc14d8d9511190245d057/lrx9rnKo24.png"
         },
         {
-          "title": "雨果获WTT男单冠军",
-          "hot": "341490",
+          "title": "曼联为什么会输给水晶宫",
+          "hot": "507163",
           "url": ""
         },
         {
-          "title": "考研数学概率论最后一课",
-          "hot": "323532",
+          "title": "看复联5前得补哪些剧情背景",
+          "hot": "491703",
+          "url": ""
+        },
+        {
+          "title": "拆解2026国产算力与大模型变局",
+          "hot": "462713",
+          "url": ""
+        },
+        {
+          "title": "各国政府如何应对全球国债危机",
+          "hot": "462690",
+          "url": ""
+        },
+        {
+          "title": "五月天演唱会幕后的故事",
+          "hot": "462617",
           "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221118/eaf2dd702d7cc14d8d9511190245d057/UF7B1wVKT2.png"
         },
         {
-          "title": "甘肃会宁地震已致39人遇难",
-          "hot": "320584",
+          "title": "喜人奇妙夜算你狠RAP",
+          "hot": "462444",
+          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221117/eaf2dd702d7cc14d8d9511190245d057/EeuqbMwao9.png"
+        },
+        {
+          "title": "UP主探访075两栖攻击舰内部",
+          "hot": "462157",
+          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221118/eaf2dd702d7cc14d8d9511190245d057/UF7B1wVKT2.png"
+        },
+        {
+          "title": "明年起部分消费税调整",
+          "hot": "451274",
           "url": ""
         },
         {
-          "title": "直击甘肃会宁地震救援",
-          "hot": "308417",
-          "url": "https://i0.hdslb.com/bfs/activity-plat/static/20251027/aafcb8031fd171c428daaa9b45867226/VaxAnHMq6w.gif"
-        },
-        {
-          "title": "数学家如何应对AI发明新工具",
-          "hot": "276852",
+          "title": "原神冰之女皇角色预告",
+          "hot": "450348",
           "url": ""
         },
         {
-          "title": "甘肃会宁发生5.8级地震",
-          "hot": "276850",
+          "title": "B站热梗年度总结",
+          "hot": "449285",
           "url": ""
         },
         {
-          "title": "考研政治大题抄材料拿分技巧",
-          "hot": "276848",
+          "title": "何同学年度梗藏品开出刀盾狗",
+          "hot": "434358",
           "url": ""
         },
         {
-          "title": "机构预测内存下跌66%",
-          "hot": "276847",
+          "title": "molodoy创历史第三Major数据",
+          "hot": "380971",
           "url": ""
         },
         {
-          "title": "AI治理面临哪些挑战",
-          "hot": "276846",
-          "url": ""
-        },
-        {
-          "title": "解读美国为何卡死英伟达",
-          "hot": "276845",
-          "url": ""
+          "title": "白银之城角色强度榜",
+          "hot": "380970",
+          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221118/eaf2dd702d7cc14d8d9511190245d057/UF7B1wVKT2.png"
         }
       ]
     },
@@ -107,84 +107,84 @@
   },
   "ai_rewrite": [
     {
-      "orig_title": "甘肃会宁地震已致39人遇难",
-      "new_title": "灾难面前，女人最该学会的事",
+      "orig_title": "习近平对甘肃会宁地震作出重要指示",
+      "new_title": "地震那一刻，你想先打给谁？",
       "track": "生活感悟",
       "adapt": "高",
-      "core_view": "无常面前，独立是最大的底气",
-      "hook": "39条生命突然消逝，你想过吗？",
-      "angle": "从灾难无常切入女性独立与珍惜当下",
-      "platform": "微博"
+      "core_view": "危难时刻见真心",
+      "hook": "地震来了，你第一个电话打给谁？答案骗不了人。",
+      "angle": "从地震避险瞬间切入，讲女性在危机中的情感排序与自我价值",
+      "platform": "全网"
     },
     {
-      "orig_title": "直击甘肃会宁地震救援",
-      "new_title": "救援现场，我看到了女性的力量",
-      "track": "生活感悟",
-      "adapt": "高",
-      "core_view": "危难时刻女性从不缺席",
-      "hook": "你以为女人只会哭？看看她们！",
-      "angle": "从救援中的女性身影切入女性力量觉醒",
-      "platform": "抖音"
-    },
-    {
-      "orig_title": "Anthropic明确跨对话审查",
-      "new_title": "AI都在自律，你还在内耗？",
+      "orig_title": "AI被断网还能赢职业棋手吗",
+      "new_title": "断网后的你，还剩下什么？",
       "track": "职场成长",
       "adapt": "高",
-      "core_view": "边界感是成年女人的顶级自律",
-      "hook": "连AI都知道要审查自己了！",
-      "angle": "从AI跨对话审查切入女性的边界感与自我管理",
-      "platform": "微博"
+      "core_view": "别让工具定义你的价值",
+      "hook": "把AI的网断了，它还能赢吗？那你呢？",
+      "angle": "借AI断网类比女性离开平台/婚姻/身份后的真实能力",
+      "platform": "全网"
     },
     {
-      "orig_title": "AI治理面临哪些挑战",
-      "new_title": "管得住AI，管不住你的情绪？",
+      "orig_title": "曼联为什么会输给水晶宫",
+      "new_title": "强队输球，问题不在对手",
+      "track": "生活感悟",
+      "adapt": "中",
+      "core_view": "内耗比对手更致命",
+      "hook": "曼联输给水晶宫，不是对手太强，是自己先乱了。",
+      "angle": "从豪门球队失利讲女性情绪内耗如何毁掉一手好牌",
+      "platform": "全网"
+    },
+    {
+      "orig_title": "看复联5前得补哪些剧情背景",
+      "new_title": "感情要补课，人生也一样",
       "track": "情感关系",
       "adapt": "中",
-      "core_view": "情绪管理是女人的必修课",
-      "hook": "全世界都在管AI，谁来管你？",
-      "angle": "从AI治理切入女性情绪管理与自我掌控",
-      "platform": "微博"
+      "core_view": "不懂前情别乱入局",
+      "hook": "看复联5前要补课，谈恋爱前你补了吗？",
+      "angle": "用观影补背景类比进入一段关系前的自我认知与功课",
+      "platform": "全网"
     },
     {
-      "orig_title": "数学家如何应对AI发明新工具",
-      "new_title": "AI来了，女人靠什么不被淘汰",
-      "track": "职场成长",
-      "adapt": "高",
-      "core_view": "持续学习是女性最硬的底牌",
-      "hook": "AI都在进化，你还在原地踏步？",
-      "angle": "从数学家拥抱AI切入女性终身学习与职场竞争力",
-      "platform": "知乎"
-    },
-    {
-      "orig_title": "考研政治大题抄材料拿分技巧",
-      "new_title": "会借力的女人，运气都不会差",
+      "orig_title": "拆解2026国产算力与大模型变局",
+      "new_title": "2026，女人也要算清自己的局",
       "track": "职场成长",
       "adapt": "中",
-      "core_view": "聪明女人懂得借力而行",
-      "hook": "抄材料也能拿分？这才是聪明！",
-      "angle": "从考试借力技巧切入女性职场中的借力智慧",
-      "platform": "抖音"
+      "core_view": "看清趋势才能不被淘汰",
+      "hook": "2026算力大洗牌，你的职业算力够用吗？",
+      "angle": "从产业变局切入女性职场竞争力与长期主义规划",
+      "platform": "全网"
     },
     {
-      "orig_title": "机构预测内存下跌66%",
-      "new_title": "内存暴跌，女人的价值在涨",
+      "orig_title": "各国政府如何应对全球国债危机",
+      "new_title": "别把人生债务留给未来的你",
       "track": "生活感悟",
       "adapt": "中",
-      "core_view": "外在贬值，内在才是增值项",
-      "hook": "内存都跌了66%，你还只靠脸？",
-      "angle": "从内存贬值切入女性投资自我而非外在",
-      "platform": "微博"
+      "core_view": "情绪债和钱债都要还",
+      "hook": "国家在还国债，你欠自己的债什么时候还？",
+      "angle": "从国债危机类比女性过度透支情绪与身体的生活方式",
+      "platform": "全网"
     },
     {
-      "orig_title": "解读美国为何卡死英伟达",
-      "new_title": "被卡脖子的痛，女人最懂",
-      "track": "情感关系",
+      "orig_title": "五月天演唱会幕后的故事",
+      "new_title": "每个发光的人，都曾躲在幕后",
+      "track": "励志情感",
+      "adapt": "高",
+      "core_view": "坚持才有舞台",
+      "hook": "五月天在台上三小时，台下是二十年的幕后。",
+      "angle": "从演唱会幕后故事讲女性不被看见时的坚持与积累",
+      "platform": "全网"
+    },
+    {
+      "orig_title": "明年起部分消费税调整",
+      "new_title": "消费税变了，你的消费观呢？",
+      "track": "生活感悟",
       "adapt": "中",
-      "core_view": "被拿捏时，要有翻盘的底气",
-      "hook": "被人卡住脖子的滋味，你尝过吗？",
-      "angle": "从芯片卡脖子切入女性在关系中的主动权",
-      "platform": "知乎"
+      "core_view": "理性消费是种自爱",
+      "hook": "消费税要调了，你的购物车还留得住吗？",
+      "angle": "从消费税调整切女性理性消费与财务独立意识",
+      "platform": "全网"
     }
   ],
   "ai_status": "success"
