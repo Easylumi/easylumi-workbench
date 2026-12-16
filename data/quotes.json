@@ -1,44 +1,44 @@
 {
   "quotes": [
     {
-      "text": "你不需要跑得很快，但你要一直在自己的路上。",
-      "en": "You don't have to run fast, but you must stay on your own path."
+      "text": "你不需要跑得很快，只要不停下来，就已经在靠近想要的生活了。",
+      "en": "You don't have to run fast; as long as you don't stop, you're already getting closer to the life you want."
     },
     {
-      "text": "温柔不是退让，是看清之后依然选择善待自己。",
-      "en": "Gentleness is not retreat; it's choosing to be kind to yourself after seeing clearly."
+      "text": "允许自己慢一点，也允许自己偶尔脆弱，温柔地对待自己，是成年人最稀缺的能力。",
+      "en": "Allow yourself to slow down and to be vulnerable sometimes. Being gentle with yourself is the rarest skill of adulthood."
     },
     {
-      "text": "慢慢来，比较快。",
-      "en": "Slowly, but surely, is faster."
+      "text": "把日子过成自己喜欢的样子，比活成别人眼中的标准答案更重要。",
+      "en": "Living life the way you like matters more than becoming the standard answer in someone else's eyes."
     }
   ],
   "poems": [
     {
       "text": "莫听穿林打叶声，何妨吟啸且徐行。",
-      "source": "苏轼《定风波》"
-    },
-    {
-      "text": "行到水穷处，坐看云起时。",
-      "source": "王维《终南别业》"
+      "source": "苏轼《定风波·莫听穿林打叶声》"
     },
     {
       "text": "山重水复疑无路，柳暗花明又一村。",
       "source": "陆游《游山西村》"
+    },
+    {
+      "text": "行到水穷处，坐看云起时。",
+      "source": "王维《终南别业》"
     }
   ],
   "daily": [
     {
-      "text": "知人者智，自知者明。胜人者有力，自胜者强。",
-      "source": "《道德经·第三十三章》"
-    },
-    {
-      "text": "不患人之不己知，患不知人也。",
-      "source": "《论语·学而》"
+      "text": "知人者智，自知者明；胜人者有力，自胜者强。",
+      "source": "《道德经》第三十三章"
     },
     {
       "text": "君子求诸己，小人求诸人。",
       "source": "《论语·卫灵公》"
+    },
+    {
+      "text": "博学之，审问之，慎思之，明辨之，笃行之。",
+      "source": "《礼记·中庸》"
     }
   ]
 }
