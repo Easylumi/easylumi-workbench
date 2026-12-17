@@ -1,16 +1,16 @@
 {
   "quotes": [
     {
-      "text": "你不需要跑得很快，只要不停下来，就已经在靠近想要的生活了。",
-      "en": "You don't have to run fast; as long as you don't stop, you're already getting closer to the life you want."
+      "text": "你不必急着成为谁，你只需要稳稳地成为自己。",
+      "en": "You don't have to rush to become someone; you just need to steadily become yourself."
     },
     {
-      "text": "允许自己慢一点，也允许自己偶尔脆弱，温柔地对待自己，是成年人最稀缺的能力。",
-      "en": "Allow yourself to slow down and to be vulnerable sometimes. Being gentle with yourself is the rarest skill of adulthood."
+      "text": "慢一点也没关系，只要每一步都走在自己的心上。",
+      "en": "It's okay to go a little slower, as long as every step follows your own heart."
     },
     {
-      "text": "把日子过成自己喜欢的样子，比活成别人眼中的标准答案更重要。",
-      "en": "Living life the way you like matters more than becoming the standard answer in someone else's eyes."
+      "text": "把日子过成自己喜欢的样子，就是最温柔的胜利。",
+      "en": "Living your days in a way you love is the gentlest kind of victory."
     }
   ],
   "poems": [
@@ -29,16 +29,16 @@
   ],
   "daily": [
     {
-      "text": "知人者智，自知者明；胜人者有力，自胜者强。",
-      "source": "《道德经》第三十三章"
+      "text": "知人者智，自知者明。",
+      "source": "《道德经·第三十三章》"
     },
     {
       "text": "君子求诸己，小人求诸人。",
       "source": "《论语·卫灵公》"
     },
     {
-      "text": "博学之，审问之，慎思之，明辨之，笃行之。",
-      "source": "《礼记·中庸》"
+      "text": "不积跬步，无以至千里；不积小流，无以成江海。",
+      "source": "《荀子·劝学》"
     }
   ]
 }
