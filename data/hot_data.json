@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-17",
-  "update_time": "2026-12-17 12:07:59",
+  "date": "2026-12-18",
+  "update_time": "2026-12-18 01:39:43",
   "track": "女性成长、励志、口播（涵盖情感关系、职场成长、读书分享、生活感悟四个方向）",
   "all_sources_failed": false,
   "platforms": {
@@ -20,79 +20,79 @@
       "count": 20,
       "items": [
         {
-          "title": "第一序列第二季开播",
-          "hot": "3482317",
-          "url": "https://i0.hdslb.com/bfs/legacy/cf580185fca2f3e1c2f63231000d24e37bb935ff.png"
-        },
-        {
-          "title": "东北人童年白月光碳烤毛蛋",
-          "hot": "2344611",
-          "url": "https://i0.hdslb.com/bfs/legacy/68107970fb977195a2b1401c087a0e77aa2ce23f.png"
-        },
-        {
-          "title": "东契奇单节狂轰31分破生涯纪录",
-          "hot": "1766030",
-          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221118/eaf2dd702d7cc14d8d9511190245d057/UF7B1wVKT2.png"
-        },
-        {
-          "title": "羊年春晚主题主标识发布",
-          "hot": "1609875",
+          "title": "羊年春晚吉祥物发布",
+          "hot": "2156785",
           "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221213/eaf2dd702d7cc14d8d9511190245d057/lrx9rnKo24.png"
         },
         {
-          "title": "年度报告上线倒计时1天",
-          "hot": "1604695",
+          "title": "RTX3070TI重新生产后有何变化",
+          "hot": "1985076",
           "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221118/eaf2dd702d7cc14d8d9511190245d057/UF7B1wVKT2.png"
         },
         {
-          "title": "毁灭博士VS影视全明星",
-          "hot": "1598808",
+          "title": "鲁比奥会竞选美国总统吗",
+          "hot": "658364",
+          "url": ""
+        },
+        {
+          "title": "官方对哈尔滨猪肉事件挂牌督办",
+          "hot": "651206",
+          "url": ""
+        },
+        {
+          "title": "大巴黎球星K77入驻B站",
+          "hot": "602010",
+          "url": ""
+        },
+        {
+          "title": "荣梓杉被刑拘",
+          "hot": "601842",
+          "url": ""
+        },
+        {
+          "title": "JDG官宣Tarzan加入",
+          "hot": "601487",
+          "url": ""
+        },
+        {
+          "title": "毁灭博士 为什么你要骗我",
+          "hot": "589601",
           "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221117/eaf2dd702d7cc14d8d9511190245d057/EeuqbMwao9.png"
         },
         {
-          "title": "逆天复联5",
-          "hot": "1575561",
-          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221117/eaf2dd702d7cc14d8d9511190245d057/EeuqbMwao9.png"
+          "title": "异于天堂游戏主题曲",
+          "hot": "537215",
+          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20240304/fbb6ffcfd09815bd66290b6b7bde1196/0ZVm0aB2HV.png"
         },
         {
-          "title": "大牙考研分析题抄材料教程发布",
-          "hot": "1231369",
+          "title": "于谦首次挑战抽象配音",
+          "hot": "522684",
           "url": ""
         },
         {
-          "title": "异人之下游戏正式开服PV",
-          "hot": "739069",
+          "title": "异人之下游戏原谅雀巢了",
+          "hot": "522683",
           "url": ""
         },
         {
-          "title": "南方多地12月下起暴雪",
-          "hot": "725887",
+          "title": "新海诚新作明年日本上映",
+          "hot": "522681",
           "url": ""
         },
         {
-          "title": "火影青年弥彦全技能玩法演示",
-          "hot": "725147",
+          "title": "师生互扇风波背后的处理困境在哪",
+          "hot": "522680",
           "url": ""
         },
         {
-          "title": "奶龙把奶蛙告了",
-          "hot": "720625",
+          "title": "异人之下开服就成气候了",
+          "hot": "522679",
           "url": ""
         },
         {
-          "title": "洛克王国S6赛季PV",
-          "hot": "709523",
-          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221118/eaf2dd702d7cc14d8d9511190245d057/UF7B1wVKT2.png"
-        },
-        {
-          "title": "2026年即将通关",
-          "hot": "693125",
+          "title": "JDG官宣新中单Creme",
+          "hot": "522678",
           "url": ""
-        },
-        {
-          "title": "张家齐把鲁豫聊哭了",
-          "hot": "686431",
-          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20240304/fbb6ffcfd09815bd66290b6b7bde1196/OBQYPHMTcv.png"
         }
       ]
     },
@@ -107,84 +107,84 @@
   },
   "ai_rewrite": [
     {
-      "orig_title": "年度报告上线倒计时1天",
-      "new_title": "年度报告里藏着你没说出口的委屈",
-      "track": "生活感悟",
-      "adapt": "高",
-      "core_view": "数字只是记录，感受才是答案",
-      "hook": "年度报告明天上线，你敢看完吗？",
-      "angle": "从年度报告数据切入，聊女性一年里的自我消耗与成长",
-      "platform": "抖音"
-    },
-    {
-      "orig_title": "2026年即将通关",
-      "new_title": "人生通关前，先扔掉这三样",
-      "track": "生活感悟",
-      "adapt": "高",
-      "core_view": "轻装上阵才能走得更远",
-      "hook": "2026要通关了，你还在背着什么？",
-      "angle": "借游戏通关比喻人生阶段，讲女性放下内耗与执念",
-      "platform": "抖音"
-    },
-    {
-      "orig_title": "张家齐把鲁豫聊哭了",
-      "new_title": "真正让人破防的是被理解",
-      "track": "情感关系",
-      "adapt": "高",
-      "core_view": "共情比道理更让人流泪",
-      "hook": "她一句话，让鲁豫当场哭了。",
-      "angle": "从张家齐与鲁豫对话切入，聊女性被看见与被理解的情感需求",
-      "platform": "抖音"
-    },
-    {
-      "orig_title": "南方多地12月下起暴雪",
-      "new_title": "暴雪天最该戒掉的是等",
-      "track": "生活感悟",
-      "adapt": "中",
-      "core_view": "别等雪停才敢出发",
-      "hook": "南方下暴雪了，你还在等什么？",
-      "angle": "用暴雪天气隐喻人生意外，鼓励女性在不确定中行动",
-      "platform": "抖音"
-    },
-    {
-      "orig_title": "大牙考研分析题抄材料教程发布",
-      "new_title": "抄材料背后是普通人的自救",
+      "orig_title": "师生互扇风波背后的处理困境在哪",
+      "new_title": "师生互扇背后，谁在逼你忍",
       "track": "职场成长",
-      "adapt": "中",
-      "core_view": "方法比死磕更重要",
-      "hook": "考研抄材料，为什么全网在学？",
-      "angle": "从考研技巧热切入，聊女性成长中学会借力与用对方法",
-      "platform": "小红书"
+      "adapt": "高",
+      "core_view": "越忍越不被尊重",
+      "hook": "被学生扇耳光的老师，反而被劝先反思？",
+      "angle": "从师生互扇切入女性在职场被要求“大度”的隐形规训",
+      "platform": "微博"
     },
     {
-      "orig_title": "东北人童年白月光碳烤毛蛋",
-      "new_title": "童年白月光教会我的事",
+      "orig_title": "官方对哈尔滨猪肉事件挂牌督办",
+      "new_title": "猪肉事件：别把劣质当便宜",
       "track": "生活感悟",
-      "adapt": "中",
-      "core_view": "怀念的是被爱的感觉",
-      "hook": "你童年那口白月光，还在吗？",
-      "angle": "从童年食物记忆切入，聊女性成长中的乡愁与自我疗愈",
-      "platform": "抖音"
+      "adapt": "高",
+      "core_view": "低价陷阱消耗的是信任",
+      "hook": "你贪的每一分便宜，都在透支你的底气",
+      "angle": "从猪肉督办事件谈女性消费观：别用廉价感换安全感",
+      "platform": "微博"
     },
     {
-      "orig_title": "东契奇单节狂轰31分破生涯纪录",
-      "new_title": "单节31分背后的狠劲",
-      "track": "职场成长",
-      "adapt": "中",
-      "core_view": "爆发来自日复一日的积累",
-      "hook": "单节31分，他凭什么爆发？",
-      "angle": "借东契奇爆发式表现，聊女性职场中的厚积薄发",
-      "platform": "抖音"
-    },
-    {
-      "orig_title": "奶龙把奶蛙告了",
-      "new_title": "连奶龙都敢维权，你呢",
+      "orig_title": "荣梓杉被刑拘",
+      "new_title": "年少成名，毁掉一个人多快",
       "track": "情感关系",
       "adapt": "中",
-      "core_view": "边界感是成年人的必修课",
-      "hook": "奶龙把奶蛙告了，你还在忍？",
-      "angle": "从IP维权热梗切入，聊女性在关系中建立边界与勇敢说不",
+      "core_view": "边界感比天赋更重要",
+      "hook": "童星被刑拘，最该警醒的是每个当妈的人",
+      "angle": "从荣梓杉事件谈女性如何建立对孩子的规则感与边界教育",
+      "platform": "微博"
+    },
+    {
+      "orig_title": "毁灭博士 为什么你要骗我",
+      "new_title": "他说“为你好”，都是骗你",
+      "track": "情感关系",
+      "adapt": "高",
+      "core_view": "谎言常披着为你好的皮",
+      "hook": "“毁灭博士为什么骗我”这句话，像极了恋爱中的你",
+      "angle": "借热梗“为什么你要骗我”切入亲密关系中的情感操控识别",
       "platform": "抖音"
+    },
+    {
+      "orig_title": "于谦首次挑战抽象配音",
+      "new_title": "敢抽象的人，都不内耗",
+      "track": "生活感悟",
+      "adapt": "中",
+      "core_view": "松弛感是最高级的自信",
+      "hook": "于谦都敢玩抽象了，你还在怕别人怎么看你？",
+      "angle": "从于谦挑战抽象配音切入女性如何摆脱“必须得体”的束缚",
+      "platform": "抖音"
+    },
+    {
+      "orig_title": "新海诚新作明年日本上映",
+      "new_title": "等一部电影，学会等自己",
+      "track": "读书分享",
+      "adapt": "中",
+      "core_view": "好作品值得等，自己也值得",
+      "hook": "新海诚新作要等一年，你等自己等了多久？",
+      "angle": "借新海诚新作定档谈“延迟满足”与女性自我成长的耐心",
+      "platform": "微博"
+    },
+    {
+      "orig_title": "JDG官宣Tarzan加入",
+      "new_title": "换队不可怕，怕的是不敢换",
+      "track": "职场成长",
+      "adapt": "中",
+      "core_view": "主动换赛道是能力不是逃避",
+      "hook": "Tarzan换队被官宣，你换工作却怕被说“不稳定”",
+      "angle": "从电竞选手转会切入女性职场跳槽与主动选择权的讨论",
+      "platform": "微博"
+    },
+    {
+      "orig_title": "羊年春晚吉祥物发布",
+      "new_title": "吉祥物年年有，你爱自己了吗",
+      "track": "生活感悟",
+      "adapt": "低",
+      "core_view": "仪式感要先给自己",
+      "hook": "春晚吉祥物都发布了，你的新年计划还是“对别人好”？",
+      "angle": "从春晚吉祥物发布切入女性新年自我关怀与仪式感营造",
+      "platform": "微博"
     }
   ],
   "ai_status": "success"
