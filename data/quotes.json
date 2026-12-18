@@ -1,19 +1,23 @@
 {
   "quotes": [
     {
-      "text": "你不必急着成为谁，你只需要稳稳地成为自己。",
-      "en": "You don't have to rush to become someone; you just need to steadily become yourself."
+      "text": "你不需要跑得比谁都快，只要还在自己的路上，就已经很了不起。",
+      "en": "You don't need to outrun anyone. As long as you're still on your own path, that's already something to be proud of."
     },
     {
-      "text": "慢一点也没关系，只要每一步都走在自己的心上。",
-      "en": "It's okay to go a little slower, as long as every step follows your own heart."
+      "text": "允许自己慢一点，花不是同一天开的，但每一朵都值得被看见。",
+      "en": "Give yourself permission to slow down. Flowers don't bloom on the same day, but every single one deserves to be seen."
     },
     {
-      "text": "把日子过成自己喜欢的样子，就是最温柔的胜利。",
-      "en": "Living your days in a way you love is the gentlest kind of victory."
+      "text": "你认真生活的样子，本身就是一种温柔的力量。",
+      "en": "The way you live your life with intention is, in itself, a gentle kind of strength."
     }
   ],
   "poems": [
+    {
+      "text": "行到水穷处，坐看云起时。",
+      "source": "王维《终南别业》"
+    },
     {
       "text": "莫听穿林打叶声，何妨吟啸且徐行。",
       "source": "苏轼《定风波·莫听穿林打叶声》"
@@ -21,24 +25,20 @@
     {
       "text": "山重水复疑无路，柳暗花明又一村。",
       "source": "陆游《游山西村》"
-    },
-    {
-      "text": "行到水穷处，坐看云起时。",
-      "source": "王维《终南别业》"
     }
   ],
   "daily": [
-    {
-      "text": "知人者智，自知者明。",
-      "source": "《道德经·第三十三章》"
-    },
     {
       "text": "君子求诸己，小人求诸人。",
       "source": "《论语·卫灵公》"
     },
     {
-      "text": "不积跬步，无以至千里；不积小流，无以成江海。",
-      "source": "《荀子·劝学》"
+      "text": "知人者智，自知者明。胜人者有力，自胜者强。",
+      "source": "《道德经·第三十三章》"
+    },
+    {
+      "text": "博学之，审问之，慎思之，明辨之，笃行之。",
+      "source": "《礼记·中庸》"
     }
   ]
 }
