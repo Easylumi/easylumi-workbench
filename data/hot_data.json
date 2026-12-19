@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "update_time": "2026-12-19 01:24:24",
+  "update_time": "2026-12-19 11:24:40",
   "track": "女性成长、励志、口播（涵盖情感关系、职场成长、读书分享、生活感悟四个方向）",
   "all_sources_failed": false,
   "platforms": {
@@ -20,78 +20,78 @@
       "count": 20,
       "items": [
         {
-          "title": "你的2026B站年度报告来啦",
-          "hot": "1927125",
+          "title": "2026你登陆B站多少天",
+          "hot": "85574277",
           "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221213/eaf2dd702d7cc14d8d9511190245d057/lrx9rnKo24.png"
         },
         {
-          "title": "韦正发爱情公寓全新花絮",
-          "hot": "1759770",
-          "url": ""
+          "title": "韩立被困血罗罩",
+          "hot": "78228610",
+          "url": "https://i0.hdslb.com/bfs/legacy/647bba88c37449d0f5a2c69f1dff1373caf20797.png"
         },
         {
-          "title": "内存长期协议面临违约风险",
-          "hot": "1612651",
+          "title": "谷歌发布Gemini Helium",
+          "hot": "1219405",
           "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221118/eaf2dd702d7cc14d8d9511190245d057/UF7B1wVKT2.png"
         },
         {
-          "title": "日本北海道发生7.2级地震",
-          "hot": "1594231",
+          "title": "尊界V800踏板支架断裂原因查明",
+          "hot": "1208372",
           "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221213/eaf2dd702d7cc14d8d9511190245d057/lrx9rnKo24.png"
         },
         {
-          "title": "国家明确大学生军训21天",
-          "hot": "1548021",
+          "title": "央视披露尊界V800调查细节",
+          "hot": "1194301",
+          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221118/eaf2dd702d7cc14d8d9511190245d057/UF7B1wVKT2.png"
+        },
+        {
+          "title": "电诈团伙为何向马达加斯加转移",
+          "hot": "873145",
           "url": ""
         },
         {
           "title": "解锁你的2026宝藏博物馆",
-          "hot": "1223556",
+          "hot": "670419",
           "url": ""
         },
         {
-          "title": "特大暴雪来了",
-          "hot": "1085370",
+          "title": "毁灭大专什么梗",
+          "hot": "530051",
+          "url": ""
+        },
+        {
+          "title": "内存长期协议面临违约风险",
+          "hot": "513462",
           "url": ""
         },
         {
           "title": "日本正式修订安保三文件",
-          "hot": "768786",
+          "hot": "508771",
           "url": ""
         },
         {
-          "title": "ATE IRON",
-          "hot": "716765",
-          "url": "https://i0.hdslb.com/bfs/activity-plat/static/20251027/aafcb8031fd171c428daaa9b45867226/VaxAnHMq6w.gif"
-        },
-        {
-          "title": "Key725的年度挚爱竟是他",
-          "hot": "650951",
-          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221118/eaf2dd702d7cc14d8d9511190245d057/UF7B1wVKT2.png"
-        },
-        {
-          "title": "全剧透评价复联5为何翻车",
-          "hot": "650684",
+          "title": "日本北海道发生7.2级地震",
+          "hot": "508767",
           "url": ""
         },
         {
-          "title": "以色列新总理什么来历",
-          "hot": "650412",
+          "title": "第五人格COA10狱城狂欢",
+          "hot": "508750",
           "url": ""
         },
         {
-          "title": "steam冬促史低游戏盘点",
-          "hot": "646905",
+          "title": "年底内娱闹剧来袭",
+          "hot": "508145",
+          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221117/eaf2dd702d7cc14d8d9511190245d057/EeuqbMwao9.png"
+        },
+        {
+          "title": "日食记回应未使用AI",
+          "hot": "505579",
           "url": ""
         },
         {
-          "title": "熊孩子惹祸究竟是谁的错",
-          "hot": "626708",
-          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20240304/fbb6ffcfd09815bd66290b6b7bde1196/OBQYPHMTcv.png"
-        },
-        {
-          "title": "荣梓杉案件梳理",
-          "hot": "624100",
+          "title": "全剧透点评复联5到底烂在哪",
+          "hot": "499214",
           "url": ""
         }
       ]
@@ -107,84 +107,84 @@
   },
   "ai_rewrite": [
     {
-      "orig_title": "你的2026B站年度报告来啦",
-      "new_title": "你的年度报告暴露了你什么",
+      "orig_title": "2026你登陆B站多少天",
+      "new_title": "你在这座城市活了多久",
       "track": "生活感悟",
-      "adapt": "高",
-      "core_view": "年度报告是你认真活过的证据",
-      "hook": "翻完你的年度报告，我哭了整整十分钟。",
-      "angle": "从年度报告的数据背后，聊女性一年来的自我投资与情绪消耗",
+      "adapt": "中",
+      "core_view": "时间不会骗人，你做了什么都算数",
+      "hook": "你在这座城市登陆了多少天？数字扎心",
+      "angle": "把平台天数换成人生计时，算算这些年值不值",
       "platform": "B站"
     },
     {
-      "orig_title": "韦正发爱情公寓全新花絮",
-      "new_title": "爱情公寓教会我的感情真相",
+      "orig_title": "韩立被困血罗罩",
+      "new_title": "困住你的从来不是外界",
       "track": "情感关系",
-      "adapt": "高",
-      "core_view": "青春里的爱情都是练习",
-      "hook": "重看爱情公寓花絮，我才看懂成年人的爱情。",
-      "angle": "借怀旧IP聊女性在感情中的成长与告别",
-      "platform": "微博"
+      "adapt": "中",
+      "core_view": "真正的牢笼是你不肯离开的心",
+      "hook": "你被什么困住了？不是他，是你自己",
+      "angle": "用“被困”隐喻情感消耗，教女性识别隐形牢笼",
+      "platform": "B站"
     },
     {
-      "orig_title": "特大暴雪来了",
-      "new_title": "暴雪天，别再等谁来接你",
-      "track": "生活感悟",
-      "adapt": "高",
-      "core_view": "靠自己的人才不怕风雪",
-      "hook": "下暴雪那天，我学会了一个人扛所有事。",
-      "angle": "从暴雪场景切入女性独立与自我照顾的生活态度",
-      "platform": "抖音/微博"
-    },
-    {
-      "orig_title": "国家明确大学生军训21天",
-      "new_title": "21天能改变一个女人吗",
+      "orig_title": "谷歌发布Gemini Helium",
+      "new_title": "AI时代女人最怕被替代",
       "track": "职场成长",
       "adapt": "高",
-      "core_view": "坚持21天就能重塑自己",
-      "hook": "军训21天能练出什么？女人也一样行。",
-      "angle": "把21天军训延伸为女性自律与习惯养成的成长法则",
-      "platform": "微博"
+      "core_view": "被替代的不是你，是你不敢变",
+      "hook": "AI越聪明，女人越该学这一件事",
+      "angle": "从AI迭代切入女性职场焦虑，讲不可替代力",
+      "platform": "科技媒体"
+    },
+    {
+      "orig_title": "央视披露尊界V800调查细节",
+      "new_title": "细节里藏着一个人的真心",
+      "track": "情感关系",
+      "adapt": "中",
+      "core_view": "爱不爱，看细节，不看嘴",
+      "hook": "他爱不爱你，调查细节就知道了",
+      "angle": "借“调查细节”讲亲密关系里的细节识人术",
+      "platform": "央视"
+    },
+    {
+      "orig_title": "电诈团伙为何向马达加斯加转移",
+      "new_title": "为什么被骗的总是你",
+      "track": "情感关系",
+      "adapt": "中",
+      "core_view": "骗子专挑心软的人下手",
+      "hook": "骗子换地方了，但你还是会被骗",
+      "angle": "从电诈转移讲女性情感与金钱防骗意识",
+      "platform": "新闻"
     },
     {
       "orig_title": "解锁你的2026宝藏博物馆",
-      "new_title": "去博物馆的女人都不焦虑",
+      "new_title": "2026给自己建一座博物馆",
       "track": "读书分享",
-      "adapt": "中",
-      "core_view": "看展是给精神充电的方式",
-      "hook": "真正高段位的女人，周末都泡在博物馆。",
-      "angle": "从逛博物馆聊女性审美、历史感与精神富养",
-      "platform": "B站/小红书"
-    },
-    {
-      "orig_title": "熊孩子惹祸究竟是谁的错",
-      "new_title": "熊孩子背后是缺席的父母",
-      "track": "情感关系",
       "adapt": "高",
-      "core_view": "每个熊孩子都有失职的大人",
-      "hook": "熊孩子闯祸，真正该被骂的是谁？",
-      "angle": "从育儿争议切入女性在家庭关系中的边界与责任",
-      "platform": "微博"
+      "core_view": "你的经历值得被好好收藏",
+      "hook": "2026，我给自己建了一座博物馆",
+      "angle": "把博物馆概念迁移到个人成长档案与阅读记录",
+      "platform": "小红书"
     },
     {
-      "orig_title": "荣梓杉案件梳理",
-      "new_title": "别让女孩的善良被利用",
-      "track": "情感关系",
-      "adapt": "中",
-      "core_view": "善良要有锋芒和底线",
-      "hook": "这件事提醒所有女孩：善良必须带刺。",
-      "angle": "借热点案件聊女性如何识别危险、保护自己",
-      "platform": "微博/抖音"
+      "orig_title": "毁灭大专什么梗",
+      "new_title": "学历低就该被看不起吗",
+      "track": "职场成长",
+      "adapt": "高",
+      "core_view": "学历是起点，不是终点",
+      "hook": "“毁灭大专”这个梗，刺痛了多少人",
+      "angle": "借梗反击学历羞辱，讲女性低学历逆袭路径",
+      "platform": "抖音"
     },
     {
-      "orig_title": "steam冬促史低游戏盘点",
-      "new_title": "会玩的女人更会生活",
+      "orig_title": "日本北海道发生7.2级地震",
+      "new_title": "人生没有预警，只有准备",
       "track": "生活感悟",
       "adapt": "中",
-      "core_view": "允许自己快乐也是成长",
-      "hook": "别再说女人只会内卷，会玩的才活得久。",
-      "angle": "从游戏话题聊女性如何给自己松绑、享受生活",
-      "platform": "Steam/小红书"
+      "core_view": "意外不打招呼，你要有底气",
+      "hook": "7.2级地震没预警，人生也是",
+      "angle": "从突发灾难讲女性的人生应急预案与底气",
+      "platform": "新闻"
     }
   ],
   "ai_status": "success"
