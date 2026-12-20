@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "update_time": "2026-12-20 00:32:24",
+  "update_time": "2026-12-20 11:04:36",
   "track": "女性成长、励志、口播（涵盖情感关系、职场成长、读书分享、生活感悟四个方向）",
   "all_sources_failed": false,
   "platforms": {
@@ -21,77 +21,77 @@
       "items": [
         {
           "title": "再看亿遍你的B站年度报告",
-          "hot": "4656989",
+          "hot": "6152908",
           "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221213/eaf2dd702d7cc14d8d9511190245d057/lrx9rnKo24.png"
         },
         {
-          "title": "显卡出货量为何暴跌56%",
-          "hot": "4308835",
+          "title": "OpenAI宣布攻克BSD猜想",
+          "hot": "5683455",
           "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221118/eaf2dd702d7cc14d8d9511190245d057/UF7B1wVKT2.png"
         },
         {
-          "title": "m0NESY入驻B站",
-          "hot": "2968048",
-          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20240304/fbb6ffcfd09815bd66290b6b7bde1196/0ZVm0aB2HV.png"
-        },
-        {
-          "title": "S赛纪录片风起今朝",
-          "hot": "1843335",
-          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20240304/fbb6ffcfd09815bd66290b6b7bde1196/OBQYPHMTcv.png"
+          "title": "东北超级碗现场",
+          "hot": "926597",
+          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221117/eaf2dd702d7cc14d8d9511190245d057/EeuqbMwao9.png"
         },
         {
           "title": "大炒面制造者达成五年全勤",
-          "hot": "1744659",
+          "hot": "731552",
+          "url": ""
+        },
+        {
+          "title": "吴宜泽6-5希金斯晋级决赛",
+          "hot": "660130",
           "url": ""
         },
         {
           "title": "食事史馆316次饭点打开B站",
-          "hot": "1669226",
+          "hot": "653419",
           "url": ""
         },
         {
-          "title": "百万英镑式降维打击",
-          "hot": "1064905",
-          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221117/eaf2dd702d7cc14d8d9511190245d057/EeuqbMwao9.png"
-        },
-        {
-          "title": "复联5彩蛋有哪些伏笔",
-          "hot": "1022995",
+          "title": "珠海航展国产武器有多先进",
+          "hot": "613368",
           "url": ""
         },
         {
-          "title": "广东为什么能降到零下6度",
-          "hot": "1011260",
+          "title": "秦牧父子相认",
+          "hot": "602795",
           "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221118/eaf2dd702d7cc14d8d9511190245d057/UF7B1wVKT2.png"
         },
         {
-          "title": "2026年的梗都在这了",
-          "hot": "994665",
-          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221118/eaf2dd702d7cc14d8d9511190245d057/UF7B1wVKT2.png"
+          "title": "m0NESY入驻B站",
+          "hot": "602510",
+          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20240304/fbb6ffcfd09815bd66290b6b7bde1196/0ZVm0aB2HV.png"
+        },
+        {
+          "title": "曼城2-1战胜赫尔城",
+          "hot": "600840",
+          "url": ""
         },
         {
           "title": "解锁你的2026宝藏博物馆",
-          "hot": "994576",
+          "hot": "600812",
           "url": ""
         },
         {
           "title": "原神胡桃单曲嗷真最终版",
-          "hot": "992256",
+          "hot": "600696",
           "url": ""
         },
         {
-          "title": "本轮降雪为何集中在南方",
-          "hot": "975085",
-          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221118/eaf2dd702d7cc14d8d9511190245d057/UF7B1wVKT2.png"
-        },
-        {
-          "title": "从人物和战略重看复联5剧情",
-          "hot": "945634",
+          "title": "电诈团伙为何向马达加斯加转移",
+          "hot": "599083",
           "url": ""
         },
         {
-          "title": "三国志王道天下备战曲",
-          "hot": "935190",
+          "title": "我们跟毁灭博士拼了吧",
+          "hot": "597156",
+          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221117/eaf2dd702d7cc14d8d9511190245d057/EeuqbMwao9.png"
+        },
+        {
+          "title": "显卡出货量为何暴跌56%",
+          "hot": "587940",
           "url": ""
         }
       ]
@@ -108,82 +108,82 @@
   "ai_rewrite": [
     {
       "orig_title": "再看亿遍你的B站年度报告",
-      "new_title": "年度报告暴露了你最孤独的样子",
+      "new_title": "年度报告里，藏着你的野心",
       "track": "生活感悟",
       "adapt": "高",
-      "core_view": "深夜刷手机是孤独的伪装",
-      "hook": "你去年最晚一次刷手机，是几点？",
-      "angle": "从年度报告深夜刷手机数据切入，聊女性如何与孤独和解",
+      "core_view": "你的时间花在哪，成长就在哪",
+      "hook": "你的年度报告，暴露了你偷偷变强的证据。",
+      "angle": "从年度报告里的深夜观看记录切入，聊女性如何在碎片时间悄悄积累成长",
       "platform": "B站"
     },
     {
-      "orig_title": "大炒面制造者达成五年全勤",
-      "new_title": "坚持五年全勤的人赢在哪里",
-      "track": "励志成长",
+      "orig_title": "OpenAI宣布攻克BSD猜想",
+      "new_title": "AI抢饭碗？女人先抢这个",
+      "track": "职场成长",
       "adapt": "高",
-      "core_view": "普通人靠坚持也能被看见",
-      "hook": "五年全勤，你知道这意味着什么吗？",
-      "angle": "从五年全勤的普通人故事切入，讲女性长期主义的价值",
+      "core_view": "与其焦虑被替代，不如先升级自己",
+      "hook": "AI又攻克世界难题，你慌了吗？",
+      "angle": "借AI突破热点，讲女性职场如何把焦虑转化为不可替代的能力",
+      "platform": "微博"
+    },
+    {
+      "orig_title": "大炒面制造者达成五年全勤",
+      "new_title": "五年全勤，普通人最狠的逆袭",
+      "track": "生活感悟",
+      "adapt": "高",
+      "core_view": "坚持五年，平凡也能变传奇",
+      "hook": "五年全勤是什么概念？看完我沉默了。",
+      "angle": "从普通人五年坚持的小事切入，讲女性长期主义的力量",
       "platform": "B站"
     },
     {
       "orig_title": "食事史馆316次饭点打开B站",
-      "new_title": "你连吃饭时间都在讨好谁",
+      "new_title": "你把时间喂给谁，就长成谁",
       "track": "生活感悟",
-      "adapt": "高",
-      "core_view": "饭点刷视频是精神缺席生活",
-      "hook": "你上一次好好吃饭，是什么时候？",
-      "angle": "从食饭时间刷视频的习惯切入，聊女性如何夺回生活主动权",
+      "adapt": "中",
+      "core_view": "吃饭时的选择，决定你的精神食粮",
+      "hook": "316次饭点打开B站，你喂给自己什么？",
+      "angle": "从饭点看什么内容切入，聊女性如何用碎片时间做高质量输入",
       "platform": "B站"
     },
     {
-      "orig_title": "百万英镑式降维打击",
-      "new_title": "被降维打击时别急着自卑",
-      "track": "职场成长",
-      "adapt": "高",
-      "core_view": "认知差距不是你的错",
-      "hook": "被人卷到怀疑人生？先听完这条",
-      "angle": "从降维打击概念切入，讲女性职场如何把差距变成成长地图",
-      "platform": "B站"
-    },
-    {
-      "orig_title": "复联5彩蛋有哪些伏笔",
-      "new_title": "感情里的彩蛋你看见了吗",
+      "orig_title": "电诈团伙为何向马达加斯加转移",
+      "new_title": "骗子都转移了，你还在原地",
       "track": "情感关系",
       "adapt": "中",
-      "core_view": "细节里藏着关系真相",
-      "hook": "他爱不爱你，彩蛋早就告诉你了",
-      "angle": "从彩蛋伏笔切入，类比感情中容易被忽略的细节信号",
-      "platform": "B站"
+      "core_view": "情感骗局也在升级，别用旧眼识人",
+      "hook": "骗子都跑马达加斯加了，你的心防呢？",
+      "angle": "借电诈转移热点，讲女性如何识别情感关系中的新型骗局",
+      "platform": "微博"
     },
     {
-      "orig_title": "广东为什么能降到零下6度",
-      "new_title": "连广东都冷了你还硬扛什么",
-      "track": "生活感悟",
-      "adapt": "中",
-      "core_view": "允许自己脆弱才是成熟",
-      "hook": "广东都零下六度了，你还嘴硬吗？",
-      "angle": "从南方罕见降温切入，聊女性不必逞强、学会示弱",
-      "platform": "B站"
-    },
-    {
-      "orig_title": "2026年的梗都在这了",
-      "new_title": "看不懂新梗就被时代甩了？",
+      "orig_title": "吴宜泽6-5希金斯晋级决赛",
+      "new_title": "6比5绝杀！女人也要会翻盘",
       "track": "职场成长",
       "adapt": "中",
-      "core_view": "不必追赶所有潮流",
-      "hook": "2026的梗你一个都看不懂？别慌",
-      "angle": "从信息焦虑切入，讲女性不必追赶潮流、守住自己的节奏",
-      "platform": "B站"
+      "core_view": "落后不可怕，关键是不放弃最后一局",
+      "hook": "6比5绝杀那一刻，我想到所有被低估的女人。",
+      "angle": "从比赛绝杀切入，讲女性在职场逆境中如何翻盘",
+      "platform": "微博"
+    },
+    {
+      "orig_title": "显卡出货量为何暴跌56%",
+      "new_title": "显卡暴跌56%，你的赛道呢",
+      "track": "职场成长",
+      "adapt": "中",
+      "core_view": "行业会变，女性要有自己的底牌",
+      "hook": "显卡出货量暴跌56%，你慌不慌？",
+      "angle": "从行业暴跌切入，讲女性如何应对职业赛道的周期性变化",
+      "platform": "微博"
     },
     {
       "orig_title": "解锁你的2026宝藏博物馆",
-      "new_title": "逛博物馆治好了我的内耗",
+      "new_title": "逛博物馆，是女人最好的充电",
       "track": "读书分享",
       "adapt": "中",
-      "core_view": "看历史能放下当下焦虑",
-      "hook": "内耗到失眠？去博物馆待一下午",
-      "angle": "从博物馆热切入，分享女性如何借历史与阅读缓解精神内耗",
+      "core_view": "文化滋养，是女性最稳的底气",
+      "hook": "2026年，你最该去的地方是博物馆。",
+      "angle": "从博物馆热切入，聊女性如何通过文化输入提升内在气场",
       "platform": "B站"
     }
   ],
