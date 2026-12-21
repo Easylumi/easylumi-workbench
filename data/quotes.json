@@ -1,19 +1,23 @@
 {
   "quotes": [
     {
-      "text": "你不需要跑得比谁都快，你只需要比昨天的自己多走一步。",
-      "en": "You don't need to outrun anyone. You just need to take one more step than yesterday's you."
+      "text": "你不需要追赶任何人的节奏，按自己的时区走，也是一种抵达。",
+      "en": "You don't need to chase anyone else's rhythm; moving in your own time zone is also a way of arriving."
     },
     {
-      "text": "慢一点没关系，只要方向是你自己选的，每一步都算数。",
-      "en": "It's okay to go slow. As long as the direction is your own choice, every step counts."
+      "text": "把日子过成自己喜欢的样子，就是最踏实的浪漫。",
+      "en": "Living your days in a way you truly love is the most grounded kind of romance."
     },
     {
-      "text": "不必活成别人眼里的标准答案，你本身就是一道开放题。",
-      "en": "You don't have to be the standard answer in someone else's eyes. You are an open-ended question in your own right."
+      "text": "允许自己慢一点，花开有花期，你也有自己的季节。",
+      "en": "Allow yourself to slow down; flowers bloom in their own season, and so do you."
     }
   ],
   "poems": [
+    {
+      "text": "行到水穷处，坐看云起时。",
+      "source": "王维《终南别业》"
+    },
     {
       "text": "竹杖芒鞋轻胜马，谁怕？一蓑烟雨任平生。",
       "source": "苏轼《定风波·莫听穿林打叶声》"
@@ -21,20 +25,16 @@
     {
       "text": "山重水复疑无路，柳暗花明又一村。",
       "source": "陆游《游山西村》"
-    },
-    {
-      "text": "千淘万漉虽辛苦，吹尽狂沙始到金。",
-      "source": "刘禹锡《浪淘沙九首·其八》"
     }
   ],
   "daily": [
     {
       "text": "知人者智，自知者明。胜人者有力，自胜者强。",
-      "source": "《道德经·第三十三章》"
+      "source": "《道德经》第三十三章"
     },
     {
-      "text": "不积跬步，无以至千里；不积小流，无以成江海。",
-      "source": "荀子《劝学》"
+      "text": "君子求诸己，小人求诸人。",
+      "source": "《论语·卫灵公》"
     },
     {
       "text": "博学之，审问之，慎思之，明辨之，笃行之。",
