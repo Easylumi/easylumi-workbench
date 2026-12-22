@@ -1,44 +1,44 @@
 {
   "quotes": [
     {
-      "text": "你不需要追赶任何人的节奏，按自己的时区走，也是一种抵达。",
-      "en": "You don't need to chase anyone else's rhythm; moving in your own time zone is also a way of arriving."
+      "text": "你不需要跑得很快，只要一直在走，就已经在路上了。",
+      "en": "You don't need to run fast; as long as you keep walking, you're already on your way."
     },
     {
-      "text": "把日子过成自己喜欢的样子，就是最踏实的浪漫。",
-      "en": "Living your days in a way you truly love is the most grounded kind of romance."
+      "text": "把日子过成自己喜欢的样子，就是对生活最好的回应。",
+      "en": "Living your days the way you love is the best response to life."
     },
     {
-      "text": "允许自己慢一点，花开有花期，你也有自己的季节。",
-      "en": "Allow yourself to slow down; flowers bloom in their own season, and so do you."
+      "text": "温柔不是软弱，是你见过世界之后，依然选择善良。",
+      "en": "Gentleness is not weakness; it's choosing kindness after seeing the world."
     }
   ],
   "poems": [
     {
-      "text": "行到水穷处，坐看云起时。",
-      "source": "王维《终南别业》"
-    },
-    {
-      "text": "竹杖芒鞋轻胜马，谁怕？一蓑烟雨任平生。",
-      "source": "苏轼《定风波·莫听穿林打叶声》"
-    },
-    {
       "text": "山重水复疑无路，柳暗花明又一村。",
       "source": "陆游《游山西村》"
+    },
+    {
+      "text": "长风破浪会有时，直挂云帆济沧海。",
+      "source": "李白《行路难·其一》"
+    },
+    {
+      "text": "沉舟侧畔千帆过，病树前头万木春。",
+      "source": "刘禹锡《酬乐天扬州初逢席上见赠》"
     }
   ],
   "daily": [
     {
-      "text": "知人者智，自知者明。胜人者有力，自胜者强。",
-      "source": "《道德经》第三十三章"
+      "text": "知人者智，自知者明。",
+      "source": "《道德经》"
     },
     {
       "text": "君子求诸己，小人求诸人。",
       "source": "《论语·卫灵公》"
     },
     {
-      "text": "博学之，审问之，慎思之，明辨之，笃行之。",
-      "source": "《礼记·中庸》"
+      "text": "不积跬步，无以至千里；不积小流，无以成江海。",
+      "source": "《荀子·劝学》"
     }
   ]
 }
