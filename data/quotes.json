@@ -1,44 +1,44 @@
 {
   "quotes": [
     {
-      "text": "你不需要跑得很快，只要一直在走，就已经在路上了。",
-      "en": "You don't need to run fast; as long as you keep walking, you're already on your way."
+      "text": "你不必跑得比谁快，只要比昨天的自己多走一步，就已经在路上了。",
+      "en": "You don't have to outrun anyone—just one step beyond yesterday's you, and you're already on your way."
     },
     {
-      "text": "把日子过成自己喜欢的样子，就是对生活最好的回应。",
-      "en": "Living your days the way you love is the best response to life."
+      "text": "慢慢来，比较快。真正属于你的东西，不会因为你走得稳一点就错过。",
+      "en": "Slow is smooth, and smooth is fast. What truly belongs to you won't slip away just because you walked steadily."
     },
     {
-      "text": "温柔不是软弱，是你见过世界之后，依然选择善良。",
-      "en": "Gentleness is not weakness; it's choosing kindness after seeing the world."
+      "text": "允许自己偶尔停下来，不是放弃，是给心留一点呼吸的余地。",
+      "en": "Allowing yourself to pause now and then isn't giving up—it's giving your heart room to breathe."
     }
   ],
   "poems": [
     {
-      "text": "山重水复疑无路，柳暗花明又一村。",
-      "source": "陆游《游山西村》"
+      "text": "莫听穿林打叶声，何妨吟啸且徐行。",
+      "source": "苏轼《定风波·莫听穿林打叶声》"
     },
     {
       "text": "长风破浪会有时，直挂云帆济沧海。",
       "source": "李白《行路难·其一》"
     },
     {
-      "text": "沉舟侧畔千帆过，病树前头万木春。",
-      "source": "刘禹锡《酬乐天扬州初逢席上见赠》"
+      "text": "山重水复疑无路，柳暗花明又一村。",
+      "source": "陆游《游山西村》"
     }
   ],
   "daily": [
     {
-      "text": "知人者智，自知者明。",
-      "source": "《道德经》"
+      "text": "知人者智，自知者明。胜人者有力，自胜者强。",
+      "source": "《道德经·第三十三章》"
     },
     {
       "text": "君子求诸己，小人求诸人。",
       "source": "《论语·卫灵公》"
     },
     {
-      "text": "不积跬步，无以至千里；不积小流，无以成江海。",
-      "source": "《荀子·劝学》"
+      "text": "博学之，审问之，慎思之，明辨之，笃行之。",
+      "source": "《礼记·中庸》"
     }
   ]
 }
