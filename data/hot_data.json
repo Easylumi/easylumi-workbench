@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-23",
-  "update_time": "2026-12-23 12:17:37",
+  "date": "2026-12-24",
+  "update_time": "2026-12-24 02:40:19",
   "track": "女性成长、励志、口播（涵盖情感关系、职场成长、读书分享、生活感悟四个方向）",
   "all_sources_failed": false,
   "platforms": {
@@ -20,78 +20,78 @@
       "count": 20,
       "items": [
         {
-          "title": "Anthropic回应限制AI能力",
-          "hot": "4192799",
-          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221118/eaf2dd702d7cc14d8d9511190245d057/UF7B1wVKT2.png"
+          "title": "寒潮又来了",
+          "hot": "691095",
+          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221213/eaf2dd702d7cc14d8d9511190245d057/lrx9rnKo24.png"
         },
         {
-          "title": "B站2026年度弹幕公布",
-          "hot": "3182545",
-          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221118/eaf2dd702d7cc14d8d9511190245d057/UF7B1wVKT2.png"
+          "title": "贾冰冷面本面教程来了",
+          "hot": "675675",
+          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221213/eaf2dd702d7cc14d8d9511190245d057/lrx9rnKo24.png"
         },
         {
-          "title": "LCK将强制出售DK席位",
-          "hot": "2665640",
-          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221118/eaf2dd702d7cc14d8d9511190245d057/UF7B1wVKT2.png"
+          "title": "Knight荣获2026年度MVP",
+          "hot": "528785",
+          "url": ""
         },
         {
-          "title": "刚加入复联就发现3个问题了",
-          "hot": "2654393",
+          "title": "DDR5现货价格持续下跌",
+          "hot": "400412",
+          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221213/eaf2dd702d7cc14d8d9511190245d057/lrx9rnKo24.png"
+        },
+        {
+          "title": "Kimi回应额度争议",
+          "hot": "269970",
+          "url": ""
+        },
+        {
+          "title": "BLG全员当选年度最佳阵容",
+          "hot": "269152",
+          "url": ""
+        },
+        {
+          "title": "毁灭大专是什么梗",
+          "hot": "267015",
           "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221117/eaf2dd702d7cc14d8d9511190245d057/EeuqbMwao9.png"
         },
         {
-          "title": "开箱我的B站年度收藏",
-          "hot": "1081170",
+          "title": "哈基羊勇闯B站跨晚后台",
+          "hot": "263025",
           "url": ""
         },
         {
-          "title": "根本没有这样的复联",
-          "hot": "773062",
+          "title": "三王代言人刘浩存官宣视频",
+          "hot": "262298",
+          "url": ""
+        },
+        {
+          "title": "吴一把是什么梗",
+          "hot": "258484",
           "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221117/eaf2dd702d7cc14d8d9511190245d057/EeuqbMwao9.png"
-        },
-        {
-          "title": "三体短篇集",
-          "hot": "634713",
-          "url": "https://i0.hdslb.com/bfs/legacy/54ca42d479065a78a123009d90f46bb7ba605c26.png"
-        },
-        {
-          "title": "揭秘星舰如何实现双级回收",
-          "hot": "571465",
-          "url": ""
-        },
-        {
-          "title": "伊斯特伍德去世",
-          "hot": "478665",
-          "url": ""
-        },
-        {
-          "title": "JDG官宣About加入",
-          "hot": "472222",
-          "url": ""
         },
         {
           "title": "DeepSeek将向普通用户收费",
-          "hot": "472219",
+          "hot": "258482",
           "url": ""
         },
         {
-          "title": "和平精英喜羊羊与灰太狼联动",
-          "hot": "472047",
+          "title": "鸣潮4.0讲述了什么故事",
+          "hot": "258480",
           "url": ""
         },
         {
-          "title": "贾冰开饭啦入驻B站",
-          "hot": "471794",
+          "title": "三体短篇集火鸡反杀人类",
+          "hot": "258479",
+          "url": "https://i0.hdslb.com/bfs/legacy/54ca42d479065a78a123009d90f46bb7ba605c26.png"
+        },
+        {
+          "title": "用AI制作鬼灭三柱大战上弦之一",
+          "hot": "258478",
           "url": ""
         },
         {
-          "title": "如果灭霸想请一天病假",
-          "hot": "469342",
-          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221117/eaf2dd702d7cc14d8d9511190245d057/EeuqbMwao9.png"
-        },
-        {
-          "title": "拉齐奥拿下意超杯冠军",
-          "hot": "459677",
+          "title": "火影玩家雷霆语言系统",
+          "hot": "258477",
           "url": ""
         }
       ]
@@ -107,84 +107,84 @@
   },
   "ai_rewrite": [
     {
-      "orig_title": "Anthropic回应限制AI能力",
-      "new_title": "AI越强大，你越值钱",
-      "track": "职场成长",
+      "orig_title": "寒潮又来了",
+      "new_title": "寒潮来了，别只会加衣",
+      "track": "生活感悟",
       "adapt": "高",
-      "core_view": "不可替代的是你的判断力",
-      "hook": "AI受限那天我才明白，女人最该练的是什么？",
-      "angle": "从AI能力边界反推女性职场核心竞争力的不可替代性",
+      "core_view": "冷天更要学会给自己留温度",
+      "hook": "寒潮又来了，你是不是又只会硬扛？",
+      "angle": "借寒潮切入女性自我照顾与情绪保暖",
       "platform": "微博"
     },
     {
-      "orig_title": "B站2026年度弹幕公布",
-      "new_title": "你的弹幕暴露了你的层次",
-      "track": "生活感悟",
+      "orig_title": "DDR5现货价格持续下跌",
+      "new_title": "价格跌了，你还在囤什么",
+      "track": "职场成长",
       "adapt": "中",
-      "core_view": "你说的话塑造你的世界",
-      "hook": "这一年你发的弹幕，全是你人生的缩影。",
-      "angle": "用年度弹幕数据切入女性语言习惯与人生状态的映射关系",
-      "platform": "B站"
+      "core_view": "别在贬值的事上死磕到底",
+      "hook": "DDR5跌疯了，你的努力也在贬值吗？",
+      "angle": "用内存降价类比个人能力迭代与及时止损",
+      "platform": "微博"
     },
     {
-      "orig_title": "开箱我的B站年度收藏",
-      "new_title": "你的收藏夹出卖了你",
-      "track": "生活感悟",
-      "adapt": "高",
-      "core_view": "收藏是欲望，行动才是人生",
-      "hook": "打开你的收藏夹，我看到了你不敢面对的自己。",
-      "angle": "从年度收藏回顾切入女性「收藏即拥有」的自我欺骗心理",
-      "platform": "B站"
+      "orig_title": "Kimi回应额度争议",
+      "new_title": "额度不够，是你不配吗",
+      "track": "职场成长",
+      "adapt": "中",
+      "core_view": "限制面前先看规则再谈委屈",
+      "hook": "Kimi被骂额度少，你被生活限流了吗？",
+      "angle": "从产品额度争议切入女性职场资源争取",
+      "platform": "微博"
     },
     {
       "orig_title": "DeepSeek将向普通用户收费",
-      "new_title": "免费的东西最贵",
-      "track": "职场成长",
-      "adapt": "中",
-      "core_view": "别把成长寄托在免费资源上",
-      "hook": "DeepSeek要收费了，但真正该焦虑的不是这个。",
-      "angle": "从AI收费切入女性自我投资意识——舍不得为自己花钱的底层逻辑",
+      "new_title": "免费结束了，你慌什么",
+      "track": "生活感悟",
+      "adapt": "高",
+      "core_view": "免费的东西最贵，成长也是",
+      "hook": "DeepSeek要收费了，你还在等免费午餐？",
+      "angle": "借AI收费聊女性为自我投资付费的觉醒",
       "platform": "微博"
     },
     {
-      "orig_title": "三体短篇集",
-      "new_title": "读三体的女人有多清醒",
+      "orig_title": "毁灭大专是什么梗",
+      "new_title": "学历被嘲，你就认命吗",
+      "track": "职场成长",
+      "adapt": "高",
+      "core_view": "起点低不等于终点低",
+      "hook": "毁灭大专是什么梗？学历低就该被定义？",
+      "angle": "从学历歧视梗切入女性逆袭与自我认同",
+      "platform": "微博"
+    },
+    {
+      "orig_title": "三体短篇集火鸡反杀人类",
+      "new_title": "火鸡反杀，你还在等谁救",
       "track": "读书分享",
       "adapt": "高",
-      "core_view": "看透规则才能不被规则困住",
-      "hook": "为什么我劝每个女生都去读一遍三体？",
-      "angle": "从三体短篇集的宇宙法则映射女性在关系与职场中的生存策略",
-      "platform": "豆瓣"
-    },
-    {
-      "orig_title": "伊斯特伍德去世",
-      "new_title": "94岁他留下这句话",
-      "track": "生活感悟",
-      "adapt": "中",
-      "core_view": "人生没有太晚的开始",
-      "hook": "他94岁离开，但他说过一句话让我哭了。",
-      "angle": "从伊斯特伍德传奇一生切入女性年龄焦虑与人生节奏话题",
+      "core_view": "别做被投喂的火鸡要反杀",
+      "hook": "火鸡反杀人类，你还在等别人给答案？",
+      "angle": "借三体短篇讲女性主动破局的阅读感悟",
       "platform": "微博"
     },
     {
-      "orig_title": "刚加入复联就发现3个问题了",
-      "new_title": "入职新公司别急着证明自己",
+      "orig_title": "用AI制作鬼灭三柱大战上弦之一",
+      "new_title": "AI都能打上弦，你呢",
       "track": "职场成长",
-      "adapt": "高",
-      "core_view": "新人先观察再出手",
-      "hook": "刚入职就发现3个问题，说还是不说？",
-      "angle": "借用复联新人梗切入女性职场新人「急于表现」的踩坑指南",
-      "platform": "B站"
+      "adapt": "中",
+      "core_view": "工具在进化你别原地踏步",
+      "hook": "AI都做出鬼灭大战了，你还在手动硬扛？",
+      "angle": "从AI二创热潮切入女性拥抱新工具提效",
+      "platform": "微博"
     },
     {
-      "orig_title": "根本没有这样的复联",
-      "new_title": "别活在别人的剧本里",
+      "orig_title": "三王代言人刘浩存官宣视频",
+      "new_title": "官宣刷屏，你被谁选中",
       "track": "情感关系",
       "adapt": "中",
-      "core_view": "完美关系是幻想，真实才是答案",
-      "hook": "根本没有这样的复联，也没有那样的爱情。",
-      "angle": "从「理想化复联」切入女性对完美伴侣/完美关系的幻想与破灭",
-      "platform": "B站"
+      "core_view": "被选中前先把自己活成品牌",
+      "hook": "刘浩存官宣刷屏，你还在等谁来选你？",
+      "angle": "借代言官宣聊女性自我价值与关系主动权",
+      "platform": "微博"
     }
   ],
   "ai_status": "success"
