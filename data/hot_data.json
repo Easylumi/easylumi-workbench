@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "update_time": "2026-12-23 02:45:49",
+  "update_time": "2026-12-23 12:17:37",
   "track": "女性成长、励志、口播（涵盖情感关系、职场成长、读书分享、生活感悟四个方向）",
   "all_sources_failed": false,
   "platforms": {
@@ -20,78 +20,78 @@
       "count": 20,
       "items": [
         {
-          "title": "点击进入2026记忆宫殿",
-          "hot": "3102512",
-          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221213/eaf2dd702d7cc14d8d9511190245d057/lrx9rnKo24.png"
+          "title": "Anthropic回应限制AI能力",
+          "hot": "4192799",
+          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221118/eaf2dd702d7cc14d8d9511190245d057/UF7B1wVKT2.png"
         },
         {
-          "title": "BLG官宣Diable加入",
-          "hot": "2866856",
-          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221213/eaf2dd702d7cc14d8d9511190245d057/lrx9rnKo24.png"
+          "title": "B站2026年度弹幕公布",
+          "hot": "3182545",
+          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221118/eaf2dd702d7cc14d8d9511190245d057/UF7B1wVKT2.png"
         },
         {
-          "title": "各大PC厂商库存创历史新高",
-          "hot": "662812",
-          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221213/eaf2dd702d7cc14d8d9511190245d057/lrx9rnKo24.png"
+          "title": "LCK将强制出售DK席位",
+          "hot": "2665640",
+          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221118/eaf2dd702d7cc14d8d9511190245d057/UF7B1wVKT2.png"
         },
         {
-          "title": "韩国年末盛典舞台锐评",
-          "hot": "391852",
-          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221213/eaf2dd702d7cc14d8d9511190245d057/lrx9rnKo24.png"
+          "title": "刚加入复联就发现3个问题了",
+          "hot": "2654393",
+          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221117/eaf2dd702d7cc14d8d9511190245d057/EeuqbMwao9.png"
         },
         {
-          "title": "4000人投过票的年度最难听KPOP",
-          "hot": "223805",
+          "title": "开箱我的B站年度收藏",
+          "hot": "1081170",
           "url": ""
         },
         {
           "title": "根本没有这样的复联",
-          "hot": "223693",
+          "hot": "773062",
           "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221117/eaf2dd702d7cc14d8d9511190245d057/EeuqbMwao9.png"
         },
         {
-          "title": "贾冰开饭啦入驻B站",
-          "hot": "223155",
+          "title": "三体短篇集",
+          "hot": "634713",
+          "url": "https://i0.hdslb.com/bfs/legacy/54ca42d479065a78a123009d90f46bb7ba605c26.png"
+        },
+        {
+          "title": "揭秘星舰如何实现双级回收",
+          "hot": "571465",
           "url": ""
         },
         {
-          "title": "Kelly Clarkson来B站了",
-          "hot": "217050",
+          "title": "伊斯特伍德去世",
+          "hot": "478665",
           "url": ""
         },
         {
-          "title": "2027VCTCN启点赛抽签出炉",
-          "hot": "204214",
-          "url": ""
-        },
-        {
-          "title": "JasonMraz马叔入驻B站",
-          "hot": "180403",
+          "title": "JDG官宣About加入",
+          "hot": "472222",
           "url": ""
         },
         {
           "title": "DeepSeek将向普通用户收费",
-          "hot": "180314",
-          "url": ""
-        },
-        {
-          "title": "2026中国大模型年度报告",
-          "hot": "180180",
-          "url": ""
-        },
-        {
-          "title": "浏阳烟花厂爆炸事故更多细节披露",
-          "hot": "176367",
+          "hot": "472219",
           "url": ""
         },
         {
           "title": "和平精英喜羊羊与灰太狼联动",
-          "hot": "176366",
+          "hot": "472047",
           "url": ""
         },
         {
-          "title": "鸣潮新联邦开场动画PV",
-          "hot": "176364",
+          "title": "贾冰开饭啦入驻B站",
+          "hot": "471794",
+          "url": ""
+        },
+        {
+          "title": "如果灭霸想请一天病假",
+          "hot": "469342",
+          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221117/eaf2dd702d7cc14d8d9511190245d057/EeuqbMwao9.png"
+        },
+        {
+          "title": "拉齐奥拿下意超杯冠军",
+          "hot": "459677",
           "url": ""
         }
       ]
@@ -107,83 +107,83 @@
   },
   "ai_rewrite": [
     {
-      "orig_title": "点击进入2026记忆宫殿",
-      "new_title": "2026年了，你还记得去年吗",
-      "track": "生活感悟",
-      "adapt": "高",
-      "core_view": "记忆是女性最珍贵的资产",
-      "hook": "你有没有发现，越长大，记忆越像一座空宫殿？",
-      "angle": "从记忆宫殿热词切入，讲女性如何用记录对抗遗忘、重建自我叙事",
-      "platform": "B站"
-    },
-    {
-      "orig_title": "各大PC厂商库存创历史新高",
-      "new_title": "库存爆了，你的焦虑也爆了",
+      "orig_title": "Anthropic回应限制AI能力",
+      "new_title": "AI越强大，你越值钱",
       "track": "职场成长",
-      "adapt": "中",
-      "core_view": "囤积不等于安全感",
-      "hook": "PC库存创历史新高，你的购物车是不是也满了？",
-      "angle": "借库存积压类比女性职场中的'囤积型焦虑'——囤课、囤证书却不行动",
+      "adapt": "高",
+      "core_view": "不可替代的是你的判断力",
+      "hook": "AI受限那天我才明白，女人最该练的是什么？",
+      "angle": "从AI能力边界反推女性职场核心竞争力的不可替代性",
       "platform": "微博"
     },
     {
-      "orig_title": "4000人投过票的年度最难听KPOP",
-      "new_title": "4000人投票选出的最难听",
+      "orig_title": "B站2026年度弹幕公布",
+      "new_title": "你的弹幕暴露了你的层次",
+      "track": "生活感悟",
+      "adapt": "中",
+      "core_view": "你说的话塑造你的世界",
+      "hook": "这一年你发的弹幕，全是你人生的缩影。",
+      "angle": "用年度弹幕数据切入女性语言习惯与人生状态的映射关系",
+      "platform": "B站"
+    },
+    {
+      "orig_title": "开箱我的B站年度收藏",
+      "new_title": "你的收藏夹出卖了你",
       "track": "生活感悟",
       "adapt": "高",
-      "core_view": "别人的评分定义不了你",
-      "hook": "4000个人投票说难听，可有人偏偏听哭了。",
-      "angle": "从'最难听KPOP'争议切入，讲女性不必活在他人评价体系里",
+      "core_view": "收藏是欲望，行动才是人生",
+      "hook": "打开你的收藏夹，我看到了你不敢面对的自己。",
+      "angle": "从年度收藏回顾切入女性「收藏即拥有」的自我欺骗心理",
       "platform": "B站"
     },
     {
       "orig_title": "DeepSeek将向普通用户收费",
-      "new_title": "免费的东西最贵，你信吗",
+      "new_title": "免费的东西最贵",
       "track": "职场成长",
-      "adapt": "高",
-      "core_view": "免费时代结束，能力才是硬通货",
-      "hook": "DeepSeek要收费了，你慌的是钱包还是能力？",
-      "angle": "从AI收费切入，讲女性职场人如何从'依赖工具'转向'不可替代'",
-      "platform": "微博"
-    },
-    {
-      "orig_title": "2026中国大模型年度报告",
-      "new_title": "AI都年度报告了，你呢",
-      "track": "职场成长",
-      "adapt": "高",
-      "core_view": "不复盘的人年年原地踏步",
-      "hook": "大模型都出年度报告了，你给自己做过总结吗？",
-      "angle": "借大模型年度报告，引导女性做个人年度复盘与成长规划",
-      "platform": "微博"
-    },
-    {
-      "orig_title": "韩国年末盛典舞台锐评",
-      "new_title": "被锐评的舞台，被审视的你",
-      "track": "情感关系",
       "adapt": "中",
-      "core_view": "被评判是常态，自洽才是本事",
-      "hook": "舞台被锐评，你的人生是不是也总有人在打分？",
-      "angle": "从舞台锐评切入，讲女性在亲密关系和社交中如何面对'被审视'",
+      "core_view": "别把成长寄托在免费资源上",
+      "hook": "DeepSeek要收费了，但真正该焦虑的不是这个。",
+      "angle": "从AI收费切入女性自我投资意识——舍不得为自己花钱的底层逻辑",
+      "platform": "微博"
+    },
+    {
+      "orig_title": "三体短篇集",
+      "new_title": "读三体的女人有多清醒",
+      "track": "读书分享",
+      "adapt": "高",
+      "core_view": "看透规则才能不被规则困住",
+      "hook": "为什么我劝每个女生都去读一遍三体？",
+      "angle": "从三体短篇集的宇宙法则映射女性在关系与职场中的生存策略",
+      "platform": "豆瓣"
+    },
+    {
+      "orig_title": "伊斯特伍德去世",
+      "new_title": "94岁他留下这句话",
+      "track": "生活感悟",
+      "adapt": "中",
+      "core_view": "人生没有太晚的开始",
+      "hook": "他94岁离开，但他说过一句话让我哭了。",
+      "angle": "从伊斯特伍德传奇一生切入女性年龄焦虑与人生节奏话题",
+      "platform": "微博"
+    },
+    {
+      "orig_title": "刚加入复联就发现3个问题了",
+      "new_title": "入职新公司别急着证明自己",
+      "track": "职场成长",
+      "adapt": "高",
+      "core_view": "新人先观察再出手",
+      "hook": "刚入职就发现3个问题，说还是不说？",
+      "angle": "借用复联新人梗切入女性职场新人「急于表现」的踩坑指南",
       "platform": "B站"
     },
     {
-      "orig_title": "浏阳烟花厂爆炸事故更多细节披露",
-      "new_title": "烟花很美，但代价谁来扛",
-      "track": "生活感悟",
+      "orig_title": "根本没有这样的复联",
+      "new_title": "别活在别人的剧本里",
+      "track": "情感关系",
       "adapt": "中",
-      "core_view": "看见光鲜背后的代价是成熟",
-      "hook": "烟花绽放那一刻很美，可有人再也看不到烟花了。",
-      "angle": "从烟花事故细节切入，讲女性成长中'看见代价'的清醒与共情力",
-      "platform": "微博"
-    },
-    {
-      "orig_title": "Kelly Clarkson来B站了",
-      "new_title": "她来了，你的勇气还在吗",
-      "track": "读书分享",
-      "adapt": "中",
-      "core_view": "偶像的力量是唤醒你自己",
-      "hook": "Kelly Clarkson入驻B站，你想起哪个不敢开始的自己？",
-      "angle": "借国际歌手入驻切入，推荐女性成长书单，讲'重新开始'的勇气",
+      "core_view": "完美关系是幻想，真实才是答案",
+      "hook": "根本没有这样的复联，也没有那样的爱情。",
+      "angle": "从「理想化复联」切入女性对完美伴侣/完美关系的幻想与破灭",
       "platform": "B站"
     }
   ],
