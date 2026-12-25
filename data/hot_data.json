@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-25",
-  "update_time": "2026-12-25 12:03:26",
+  "date": "2026-12-26",
+  "update_time": "2026-12-26 02:20:18",
   "track": "女性成长、励志、口播（涵盖情感关系、职场成长、读书分享、生活感悟四个方向）",
   "all_sources_failed": false,
   "platforms": {
@@ -20,79 +20,79 @@
       "count": 20,
       "items": [
         {
-          "title": "喜羊羊与灰太狼全员出镜送祝福",
-          "hot": "2166935",
+          "title": "绿龙官宣下放zont1x",
+          "hot": "5555572",
           "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221118/eaf2dd702d7cc14d8d9511190245d057/UF7B1wVKT2.png"
         },
         {
-          "title": "影月月晒B站原神数据报告",
-          "hot": "1935177",
-          "url": ""
-        },
-        {
-          "title": "国产大模型年终报告",
-          "hot": "611522",
-          "url": ""
-        },
-        {
-          "title": "如何评价BLG与Diable签约",
-          "hot": "611507",
+          "title": "剧版哈利波特首播好看吗",
+          "hot": "2929923",
           "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221118/eaf2dd702d7cc14d8d9511190245d057/UF7B1wVKT2.png"
         },
         {
-          "title": "镇魂街项羽压制死神",
-          "hot": "611454",
+          "title": "TLC闪存累计下跌60%",
+          "hot": "1379788",
+          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221213/eaf2dd702d7cc14d8d9511190245d057/lrx9rnKo24.png"
+        },
+        {
+          "title": "还原复联5终极真相",
+          "hot": "393810",
+          "url": ""
+        },
+        {
+          "title": "10项高难题目测各AI模型能力",
+          "hot": "350660",
+          "url": ""
+        },
+        {
+          "title": "新生代歌手Live现场锐评",
+          "hot": "349082",
+          "url": ""
+        },
+        {
+          "title": "守护解放西现抓马三角恋",
+          "hot": "343945",
           "url": "http://i0.hdslb.com/bfs/activity-plat/static/20240304/fbb6ffcfd09815bd66290b6b7bde1196/OBQYPHMTcv.png"
         },
         {
-          "title": "假如春晚小品全是网络热梗",
-          "hot": "610672",
+          "title": "局部暴雪来了",
+          "hot": "343033",
           "url": ""
         },
         {
-          "title": "国模如何突破算力封锁",
-          "hot": "605404",
+          "title": "KPOP新歌盲盒",
+          "hot": "337076",
           "url": ""
         },
         {
-          "title": "鞠婧祎B站跨年晚会彩排",
-          "hot": "598431",
-          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221118/eaf2dd702d7cc14d8d9511190245d057/UF7B1wVKT2.png"
+          "title": "谷歌Antigravity正式支持中文",
+          "hot": "307129",
+          "url": ""
         },
         {
-          "title": "宇宙毁灭怎么不找找自己问题",
-          "hot": "594313",
+          "title": "晓艳魔咒学开课",
+          "hot": "307128",
           "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221117/eaf2dd702d7cc14d8d9511190245d057/EeuqbMwao9.png"
         },
         {
-          "title": "韩剧信号续作会烂尾吗",
-          "hot": "586716",
+          "title": "宇宙毁灭怎么不找找自己问题",
+          "hot": "307126",
+          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221117/eaf2dd702d7cc14d8d9511190245d057/EeuqbMwao9.png"
+        },
+        {
+          "title": "沈腾斯内普与魁地奇比赛",
+          "hot": "307125",
+          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20240304/fbb6ffcfd09815bd66290b6b7bde1196/OBQYPHMTcv.png"
+        },
+        {
+          "title": "Diable 用精彩的比赛回报大家",
+          "hot": "307124",
           "url": ""
         },
         {
-          "title": "王者王昭君梦江南皮肤PV",
-          "hot": "563632",
+          "title": "李佳航后悔没要陈赫送的电脑",
+          "hot": "307065",
           "url": ""
-        },
-        {
-          "title": "华强买瓜 反转最多的一次",
-          "hot": "485250",
-          "url": ""
-        },
-        {
-          "title": "BLG官宣Bin续约两年",
-          "hot": "470410",
-          "url": ""
-        },
-        {
-          "title": "特朗普拟收购美红十字会总部",
-          "hot": "455729",
-          "url": ""
-        },
-        {
-          "title": "虚环二测玩法解析",
-          "hot": "455228",
-          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221118/eaf2dd702d7cc14d8d9511190245d057/UF7B1wVKT2.png"
         }
       ]
     },
@@ -107,83 +107,83 @@
   },
   "ai_rewrite": [
     {
-      "orig_title": "喜羊羊与灰太狼全员出镜送祝福",
-      "new_title": "童年动画教我的成长真相",
-      "track": "生活感悟",
-      "adapt": "中",
-      "core_view": "动画角色都在成长，你呢",
-      "hook": "喜羊羊都全员出镜了，你还在原地踏步？",
-      "angle": "从童年动画角色的成长变化，反观成年人是否停止成长",
-      "platform": "B站"
-    },
-    {
-      "orig_title": "国产大模型年终报告",
-      "new_title": "AI时代女性如何不被淘汰",
-      "track": "职场成长",
+      "orig_title": "守护解放西现抓马三角恋",
+      "new_title": "抓马三角恋，别当女主",
+      "track": "情感关系",
       "adapt": "高",
-      "core_view": "会用AI的人才能留下来",
-      "hook": "大模型年终报告出来了，你还在焦虑被取代吗？",
-      "angle": "用AI年终报告切入，聊女性职场中如何借力AI实现弯道超车",
-      "platform": "微博"
-    },
-    {
-      "orig_title": "鞠婧祎B站跨年晚会彩排",
-      "new_title": "她凭什么能一直红？",
-      "track": "职场成长",
-      "adapt": "中",
-      "core_view": "持续精进才是底气",
-      "hook": "鞠婧祎彩排又被夸了，她凭什么一直红？",
-      "angle": "从鞠婧祎的敬业和持续精进切入，聊女性在职场中如何保持长期竞争力",
-      "platform": "B站"
-    },
-    {
-      "orig_title": "宇宙毁灭怎么不找找自己问题",
-      "new_title": "别再问凭什么，先问自己",
-      "track": "生活感悟",
-      "adapt": "高",
-      "core_view": "向内归因才是破局开始",
-      "hook": "宇宙毁灭都怪自己？这句话扎了多少人的心？",
-      "angle": "借热梗反讽外归因心态，引导女性学会向内审视、自我负责",
+      "core_view": "别在三角关系里等被选",
+      "hook": "你以为是爱情，其实是别人剧本里的道具。",
+      "angle": "从抓马三角恋切入，讲女性在暧昧竞争中的自我消耗与及时止损",
       "platform": "抖音"
     },
     {
-      "orig_title": "韩剧信号续作会烂尾吗",
-      "new_title": "感情烂尾前早有信号",
-      "track": "情感关系",
+      "orig_title": "李佳航后悔没要陈赫送的电脑",
+      "new_title": "别等失去才后悔",
+      "track": "生活感悟",
       "adapt": "高",
-      "core_view": "烂尾不是突然发生的",
-      "hook": "信号续作会不会烂尾？你的感情早就给过信号了。",
-      "angle": "借剧集续作烂尾话题，类比感情中那些被忽视的预警信号",
-      "platform": "豆瓣"
-    },
-    {
-      "orig_title": "BLG官宣Bin续约两年",
-      "new_title": "续约思维：让自己值得被留",
-      "track": "职场成长",
-      "adapt": "中",
-      "core_view": "被续约是因为不可替代",
-      "hook": "Bin续约两年，你多久没给自己续约了？",
-      "angle": "从电竞选手续约聊职场女性的不可替代性与个人品牌经营",
+      "core_view": "想要就开口，别用后悔买单",
+      "hook": "你后悔的那件事，其实当年就差一句话。",
+      "angle": "借“后悔没要”讲女性不敢开口、羞于争取的心理惯性",
       "platform": "微博"
     },
     {
-      "orig_title": "假如春晚小品全是网络热梗",
-      "new_title": "跟风的人永远慢一步",
+      "orig_title": "新生代歌手Live现场锐评",
+      "new_title": "翻车不可怕，怕的是不敢唱",
+      "track": "职场成长",
+      "adapt": "高",
+      "core_view": "真本事都在不完美里练成",
+      "hook": "Live翻车被群嘲，她却因此涨粉了。",
+      "angle": "从现场锐评切入，讲女性在公开场合允许自己“不完美”的勇气",
+      "platform": "抖音"
+    },
+    {
+      "orig_title": "剧版哈利波特首播好看吗",
+      "new_title": "经典重拍，你的成长也一样",
+      "track": "读书分享",
+      "adapt": "中",
+      "core_view": "重来一次，不是否定过去",
+      "hook": "哈利波特重拍被骂，我却看到了女性成长的影子。",
+      "angle": "借经典IP翻拍争议，讲女性“重启人生”不必向旧版本道歉",
+      "platform": "微博"
+    },
+    {
+      "orig_title": "局部暴雪来了",
+      "new_title": "暴雪来了，先给自己加衣",
       "track": "生活感悟",
       "adapt": "中",
-      "core_view": "跟风热梗不如造自己的梗",
-      "hook": "春晚全是网络热梗，跟风的你还在追别人吗？",
-      "angle": "从热梗堆砌切入，聊女性别做跟风者，要做自己人生的原创者",
+      "core_view": "先照顾好自己再管别人",
+      "hook": "降温那天，你第一个想到的是谁？",
+      "angle": "从暴雪降温切入，讲女性总先照顾别人、忘了给自己取暖",
       "platform": "抖音"
     },
     {
       "orig_title": "宇宙毁灭怎么不找找自己问题",
-      "new_title": "越爱抱怨的人越难成长",
+      "new_title": "别什么都怪自己",
       "track": "情感关系",
       "adapt": "高",
-      "core_view": "抱怨是关系里的隐形杀手",
-      "hook": "总说'都是TA的问题'，你的关系正在被这句话毁掉。",
-      "angle": "从反讽热梗切入亲密关系，聊总是外归因如何消耗感情",
+      "core_view": "别把全世界的错都揽身上",
+      "hook": "宇宙毁灭都怪你？你又不是太阳。",
+      "angle": "反讽“找找自己问题”，讲女性过度自省与内耗的陷阱",
+      "platform": "抖音"
+    },
+    {
+      "orig_title": "TLC闪存累计下跌60%",
+      "new_title": "跌60%的启示：别死守",
+      "track": "职场成长",
+      "adapt": "中",
+      "core_view": "该止损时别硬扛",
+      "hook": "一个跌了60%的行业，教会我及时转身。",
+      "angle": "从行业下跌讲女性职业选择中的沉没成本与及时止损",
+      "platform": "微博"
+    },
+    {
+      "orig_title": "10项高难题目测各AI模型能力",
+      "new_title": "AI都在考试，你呢",
+      "track": "职场成长",
+      "adapt": "中",
+      "core_view": "持续进化才是安全感",
+      "hook": "AI都在被测评，你多久没升级自己了？",
+      "angle": "从AI能力测评切入，讲女性职场里的持续学习与不可替代性",
       "platform": "抖音"
     }
   ],
