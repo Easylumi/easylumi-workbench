@@ -1,30 +1,30 @@
 {
   "quotes": [
     {
-      "text": "你不需要变成别人喜欢的样子，你只需要成为你自己，然后找到那些本来就喜欢你的人。",
-      "en": "You don't need to become who others like. Just be yourself, and you'll find those who already like you for who you are."
+      "text": "你不需要很厉害才能开始，但你需要开始才会很厉害。",
+      "en": "You don't have to be great to start, but you have to start to be great."
     },
     {
-      "text": "慢一点没关系，只要方向是对的，每一步都算数。",
-      "en": "It's okay to go slow. As long as the direction is right, every step counts."
+      "text": "慢慢来，比较快。",
+      "en": "Slow is smooth, smooth is fast."
     },
     {
-      "text": "允许自己偶尔脆弱，但别忘了你比想象中更坚韧。",
-      "en": "Allow yourself to be vulnerable sometimes, but never forget you are stronger than you think."
+      "text": "允许自己慢慢生长，你本来就有自己的花期。",
+      "en": "Allow yourself to grow slowly—you have your own season to bloom."
     }
   ],
   "poems": [
     {
+      "text": "采菊东篱下，悠然见南山。",
+      "source": "陶渊明《饮酒·其五》"
+    },
+    {
+      "text": "行到水穷处，坐看云起时。",
+      "source": "王维《终南别业》"
+    },
+    {
       "text": "竹杖芒鞋轻胜马，谁怕？一蓑烟雨任平生。",
       "source": "苏轼《定风波·莫听穿林打叶声》"
-    },
-    {
-      "text": "长风破浪会有时，直挂云帆济沧海。",
-      "source": "李白《行路难·其一》"
-    },
-    {
-      "text": "山重水复疑无路，柳暗花明又一村。",
-      "source": "陆游《游山西村》"
     }
   ],
   "daily": [
@@ -33,12 +33,12 @@
       "source": "《道德经·第三十三章》"
     },
     {
-      "text": "不患人之不己知，患不知人也。",
-      "source": "《论语·学而》"
-    },
-    {
       "text": "博学之，审问之，慎思之，明辨之，笃行之。",
       "source": "《礼记·中庸》"
+    },
+    {
+      "text": "君子求诸己，小人求诸人。",
+      "source": "《论语·卫灵公》"
     }
   ]
 }
