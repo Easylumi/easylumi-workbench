@@ -1,40 +1,40 @@
 {
   "quotes": [
     {
-      "text": "你不必追赶别人的时钟，你的花期由你自己决定。",
-      "en": "You don't have to chase anyone else's clock—your season of blooming is yours to decide."
+      "text": "你不需要跑得很快，只要不停下脚步，就已经在靠近想去的地方。",
+      "en": "You don't need to run fast; just don't stop, and you're already getting closer to where you want to be."
     },
     {
-      "text": "允许自己慢慢来，温柔地对待那个还在成长的自己。",
-      "en": "Allow yourself to go slowly, and be gentle with the version of you that is still growing."
+      "text": "允许自己慢一点，也是一种温柔的力量。",
+      "en": "Allowing yourself to go slow is also a gentle kind of strength."
     },
     {
-      "text": "真正的清醒，是看清生活后，依然选择热爱它。",
-      "en": "True clarity is seeing life clearly and still choosing to love it."
+      "text": "别急着让所有人理解你，先好好理解自己。",
+      "en": "Don't rush to be understood by everyone; first, understand yourself well."
     }
   ],
   "poems": [
     {
-      "text": "行到水穷处，坐看云起时。",
-      "source": "王维《终南别业》"
-    },
-    {
-      "text": "竹杖芒鞋轻胜马，谁怕？一蓑烟雨任平生。",
-      "source": "苏轼《定风波》"
-    },
-    {
       "text": "山重水复疑无路，柳暗花明又一村。",
       "source": "陆游《游山西村》"
+    },
+    {
+      "text": "长风破浪会有时，直挂云帆济沧海。",
+      "source": "李白《行路难·其一》"
+    },
+    {
+      "text": "千磨万击还坚劲，任尔东西南北风。",
+      "source": "郑燮《竹石》"
     }
   ],
   "daily": [
     {
-      "text": "知者不惑，仁者不忧，勇者不惧。",
-      "source": "《论语·子罕》"
+      "text": "知人者智，自知者明。胜人者有力，自胜者强。",
+      "source": "《道德经·第三十三章》"
     },
     {
-      "text": "自胜者强。",
-      "source": "《道德经》第三十三章"
+      "text": "君子求诸己，小人求诸人。",
+      "source": "《论语·卫灵公》"
     },
     {
       "text": "博学之，审问之，慎思之，明辨之，笃行之。",
