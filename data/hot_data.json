@@ -1,6 +1,6 @@
 {
-  "date": "2027-01-01",
-  "update_time": "2027-01-01 12:52:04",
+  "date": "2027-01-02",
+  "update_time": "2027-01-02 03:28:02",
   "track": "女性成长、励志、口播（涵盖情感关系、职场成长、读书分享、生活感悟四个方向）",
   "all_sources_failed": false,
   "platforms": {
@@ -21,78 +21,78 @@
       "items": [
         {
           "title": "2027新年贺词",
-          "hot": "9152490",
+          "hot": "1002861",
           "url": ""
         },
         {
           "title": "B站跨年晚会",
-          "hot": "8878915",
+          "hot": "997197",
           "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221213/eaf2dd702d7cc14d8d9511190245d057/lrx9rnKo24.png"
         },
         {
-          "title": "天安门广场升旗仪式",
-          "hot": "8416083",
+          "title": "在高中元旦联欢会上跳宅舞",
+          "hot": "917699",
           "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221213/eaf2dd702d7cc14d8d9511190245d057/lrx9rnKo24.png"
         },
         {
-          "title": "国防部的新年祝福有多硬核",
-          "hot": "2064286",
+          "title": "DDR5颗粒合约价下跌",
+          "hot": "603330",
+          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221213/eaf2dd702d7cc14d8d9511190245d057/lrx9rnKo24.png"
+        },
+        {
+          "title": "KSG 深圳DYG",
+          "hot": "566260",
+          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221213/eaf2dd702d7cc14d8d9511190245d057/lrx9rnKo24.png"
+        },
+        {
+          "title": "广州TTG 上海RNG.M",
+          "hot": "370072",
+          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221213/eaf2dd702d7cc14d8d9511190245d057/lrx9rnKo24.png"
+        },
+        {
+          "title": "2026值得回看的十部佳片",
+          "hot": "262835",
+          "url": ""
+        },
+        {
+          "title": "首登B站跨晚的梦龙乐队有多燃",
+          "hot": "254538",
           "url": ""
         },
         {
           "title": "格瑞的过去全是刀子",
-          "hot": "1991515",
+          "hot": "222920",
           "url": "http://i0.hdslb.com/bfs/activity-plat/static/20240304/fbb6ffcfd09815bd66290b6b7bde1196/OBQYPHMTcv.png"
         },
         {
-          "title": "2026值得回看的十部佳片",
-          "hot": "1987350",
+          "title": "杨澜张新成谈B站跨晚舞台",
+          "hot": "210457",
           "url": ""
         },
         {
-          "title": "三十六贱笑盖里老哥闪现跨晚",
-          "hot": "1856682",
-          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221118/eaf2dd702d7cc14d8d9511190245d057/UF7B1wVKT2.png"
-        },
-        {
-          "title": "OpenAI称推翻彭罗斯两大猜想",
-          "hot": "1646738",
-          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221118/eaf2dd702d7cc14d8d9511190245d057/UF7B1wVKT2.png"
-        },
-        {
-          "title": "新年快乐 影视剧温馨混剪",
-          "hot": "1573178",
+          "title": "2027全平台跨晚都有哪些名场面",
+          "hot": "200203",
           "url": ""
         },
         {
-          "title": "拆机内存颗粒冲击市场",
-          "hot": "1461215",
+          "title": "南通Hero久竞西安WE",
+          "hot": "200202",
           "url": ""
         },
         {
-          "title": "OpenAI称突破理论物理",
-          "hot": "1461128",
+          "title": "AI公司数学战争谁是赢家",
+          "hot": "200200",
           "url": ""
         },
         {
-          "title": "特斯拉第三代人形机器人亮相",
-          "hot": "1460999",
+          "title": "百战成诗2027版来了",
+          "hot": "200199",
           "url": ""
         },
         {
-          "title": "单依纯跨年独唱5首组曲",
-          "hot": "1460356",
-          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221118/eaf2dd702d7cc14d8d9511190245d057/UF7B1wVKT2.png"
-        },
-        {
-          "title": "恋与深空肯定幸福一整年PV",
-          "hot": "1453010",
-          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221118/eaf2dd702d7cc14d8d9511190245d057/UF7B1wVKT2.png"
-        },
-        {
-          "title": "如何评价复联5的剧本水平",
-          "hot": "1422968",
-          "url": "http://i0.hdslb.com/bfs/activity-plat/static/20221118/eaf2dd702d7cc14d8d9511190245d057/UF7B1wVKT2.png"
+          "title": "全部都是你杨超越好甜",
+          "hot": "200198",
+          "url": ""
         }
       ]
     },
@@ -108,83 +108,83 @@
   "ai_rewrite": [
     {
       "orig_title": "2027新年贺词",
-      "new_title": "新年贺词里最戳女性的一句",
+      "new_title": "新年别许愿，先做这件事",
       "track": "生活感悟",
       "adapt": "高",
-      "core_view": "把大词翻译成你的人生计划",
-      "hook": "别再只转发新年贺词了，有一句是写给你的。",
-      "angle": "从贺词中提取“个体奋斗”“长期主义”等关键词，翻译成女性年度目标清单",
-      "platform": "全网热榜"
+      "core_view": "新年规划从复盘开始",
+      "hook": "新的一年，别急着许愿，先做这一件事。",
+      "angle": "借新年贺词的热度，谈女性如何用复盘代替许愿，重启人生",
+      "platform": "全网"
     },
     {
       "orig_title": "B站跨年晚会",
-      "new_title": "看跨晚我才懂：女人要会选",
-      "track": "生活感悟",
-      "adapt": "中",
-      "core_view": "选对舞台比用力更重要",
-      "hook": "跨年晚会刷屏，我只记住一个道理。",
-      "angle": "借跨晚节目单的取舍逻辑，讲女性人生选择的“排期思维”",
+      "new_title": "跨年夜，你在取悦谁",
+      "track": "情感关系",
+      "adapt": "高",
+      "core_view": "讨好别人不如取悦自己",
+      "hook": "跨年那晚，你发的那条朋友圈是给谁看的？",
+      "angle": "从跨年晚会的热闹氛围切入，聊女性在节日中的自我取悦",
       "platform": "B站"
     },
     {
-      "orig_title": "天安门广场升旗仪式",
-      "new_title": "升旗仪式教会我的自律真相",
+      "orig_title": "在高中元旦联欢会上跳宅舞",
+      "new_title": "被说幼稚？她赢了所有人",
       "track": "职场成长",
       "adapt": "中",
-      "core_view": "坚持是精确到秒的日常",
-      "hook": "零下几度去看升旗，我哭的不是感动。",
-      "angle": "从升旗的“准时”切入女性自律：真正的成长靠仪式感驱动",
-      "platform": "抖音"
-    },
-    {
-      "orig_title": "国防部的新年祝福有多硬核",
-      "new_title": "硬核祝福：女孩的安全感自己给",
-      "track": "情感关系",
-      "adapt": "中",
-      "core_view": "底气来自实力不是被保护",
-      "hook": "国防部这句祝福，比任何情话都硬核。",
-      "angle": "用“硬核”对比“软依赖”，讲女性在关系里的底气和边界",
-      "platform": "抖音"
+      "core_view": "热爱本身就是底气",
+      "hook": "有人说她幼稚，可那天全班都在为她鼓掌。",
+      "angle": "借高中女生跳宅舞被议论，聊女性如何不被他人的评价定义",
+      "platform": "B站"
     },
     {
       "orig_title": "2026值得回看的十部佳片",
-      "new_title": "这十部电影，女人越早看越好",
+      "new_title": "这10部电影，女人必看",
       "track": "读书分享",
       "adapt": "高",
-      "core_view": "好作品是女性认知的镜子",
-      "hook": "2026这十部片，我劝每个女生补上。",
-      "angle": "从片单中挑3部女性成长向作品，做“观影即读书”的认知拆解",
-      "platform": "小红书"
+      "core_view": "电影是女性的精神镜子",
+      "hook": "这10部电影，每一部都在教女人怎么活。",
+      "angle": "从佳片片单中筛选女性成长视角，做电影书单式口播",
+      "platform": "全网"
     },
     {
-      "orig_title": "OpenAI称突破理论物理",
-      "new_title": "AI都突破物理了，你还在怕学不会？",
-      "track": "职场成长",
-      "adapt": "中",
-      "core_view": "别用年龄给学习设限",
-      "hook": "AI都在突破物理了，你还在说学不动？",
-      "angle": "借科技大新闻反推女性学习焦虑，讲“可迁移能力”比技能更重要",
-      "platform": "微博"
-    },
-    {
-      "orig_title": "特斯拉第三代人形机器人亮相",
-      "new_title": "机器人来了，女人该攒什么本事",
-      "track": "职场成长",
-      "adapt": "中",
-      "core_view": "不可替代的是情绪与判断",
-      "hook": "机器人都会干活了，你靠什么不被替代？",
-      "angle": "从机器人替代焦虑切入，讲女性职场护城河：共情力、审美力、决策力",
-      "platform": "抖音"
-    },
-    {
-      "orig_title": "恋与深空肯定幸福一整年PV",
-      "new_title": "游戏里的幸福，现实能要吗",
+      "orig_title": "杨澜张新成谈B站跨晚舞台",
+      "new_title": "杨澜这句话，说透女人",
       "track": "情感关系",
       "adapt": "高",
-      "core_view": "别把情绪价值外包给虚拟",
-      "hook": "游戏里被宠一整年，现实里你敢开口吗？",
-      "angle": "从乙游“幸福PV”切入，讲女性如何把被爱的需求说出口、落到现实关系",
-      "platform": "小红书"
+      "core_view": "女性成长要敢于表达",
+      "hook": "杨澜在跨晚说的这句话，值得所有女人听三遍。",
+      "angle": "借杨澜对话内容，提炼女性表达力与自我认知的金句观点",
+      "platform": "B站"
+    },
+    {
+      "orig_title": "2027全平台跨晚都有哪些名场面",
+      "new_title": "跨晚名场面，藏着你的人生",
+      "track": "生活感悟",
+      "adapt": "中",
+      "core_view": "每个名场面都是人生缩影",
+      "hook": "今年跨晚最火的几个名场面，其实藏着你的人生。",
+      "angle": "用跨晚名场面做隐喻，串联女性成长中的高光与低谷",
+      "platform": "全网"
+    },
+    {
+      "orig_title": "全部都是你杨超越好甜",
+      "new_title": "杨超越的甜，是装不出来的",
+      "track": "情感关系",
+      "adapt": "中",
+      "core_view": "真诚才是最好的魅力",
+      "hook": "杨超越为什么越被骂越火？答案就两个字。",
+      "angle": "从杨超越的舞台表现聊女性真诚感与情绪价值",
+      "platform": "B站"
+    },
+    {
+      "orig_title": "百战成诗2027版来了",
+      "new_title": "百战成诗，女人也要百战",
+      "track": "职场成长",
+      "adapt": "中",
+      "core_view": "每一次战斗都在成就自己",
+      "hook": "百战成诗2027版来了，可女人的战场从来不止一个。",
+      "angle": "借百战成诗的热血感，聊女性在职场和生活中的多重战斗",
+      "platform": "B站"
     }
   ],
   "ai_status": "success"
